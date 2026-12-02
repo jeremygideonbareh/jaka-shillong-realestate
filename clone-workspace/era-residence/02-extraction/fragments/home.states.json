@@ -1,0 +1,62 @@
+[
+  {
+    "selector": ".wf-force-outline-none[tabindex=\"-1\"]:focus",
+    "css": "outline: none;"
+  },
+  {
+    "selector": "a:active, a:hover",
+    "css": "outline: 0px;"
+  },
+  {
+    "selector": ".w-input:focus, .w-select:focus",
+    "css": "border-color: rgb(56, 152, 236); outline: 0px;"
+  },
+  {
+    "selector": ".w-slider-dot:focus",
+    "css": "outline: none; box-shadow: rgb(255, 255, 255) 0px 0px 0px 2px;"
+  },
+  {
+    "selector": ".w-slider-dot:focus.w-active",
+    "css": "box-shadow: none;"
+  },
+  {
+    "selector": ".w-slider-arrow-left:focus, .w-slider-arrow-right:focus",
+    "css": "outline: 0px;"
+  },
+  {
+    "selector": ".w-dropdown-toggle:focus",
+    "css": "outline: 0px;"
+  },
+  {
+    "selector": ".w-dropdown-link:focus",
+    "css": "outline: 0px;"
+  },
+  {
+    "selector": ".w-lightbox-inactive, .w-lightbox-inactive:hover",
+    "css": "opacity: 0; pointer-events: none;"
+  },
+  {
+    "selector": ".w-nav-button:focus",
+    "css": "outline: 0px;"
+  },
+  {
+    "selector": ".w-tab-link:focus",
+    "css": "outline: 0px;"
+  },
+  {
+    "selector": ".input_field:focus",
+    "css": "border-style: none none solid; border-width: 0px 0px 1px; border-color: var(--_colors---other--transparent)var(--_colors---other--transparent)var(--_colors---base-1000--primary);"
+  },
+  {
+    "selector": ".article-text a:hover",
+    "css": "text-decoration: none;"
+  },
+  {
+    "selector": ".text-link:hover",
+    "css": "text-decoration: none;"
+  },
+  {
+    "selector": "[data-hover-group]:has([data-hover-item]:hover)",
+    "css": ""
+  }
+]

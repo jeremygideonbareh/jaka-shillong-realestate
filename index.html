@@ -1,0 +1,712 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JAKA Shillong Real Estate — Highland Properties &amp; Assam-Type Residences</title>
+    <meta name="description" content="Curated hillside plots, solar-powered homes, and Assam-type residences across Shillong and New Shillong, Meghalaya. Call +91 98622 15517." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400&family=Pinyon+Script&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./src/styles/tokens.css" />
+    <link rel="stylesheet" href="./src/styles/base.css" />
+    <link rel="stylesheet" href="./src/styles/components.css" />
+    <link rel="stylesheet" href="./src/styles/home.css" />
+  </head>
+  <body>
+    <!-- Boot Sequence Preloader -->
+    <div class="preloader" data-preloader aria-hidden="true">
+      <div class="preloader_bg_a">
+        <span class="preloader_bg_a_text">Shillong</span>
+      </div>
+      <div class="preloader_bg_decor">
+        <svg viewBox="0 0 1000 600" preserveAspectRatio="none" fill="none">
+          <polygon points="14,1 986,1 999,14 999,586 986,599 14,599 1,586 1,14" stroke="rgba(255,255,255,0.18)" stroke-width="1" vector-effect="non-scaling-stroke" />
+        </svg>
+      </div>
+      <div class="preloader_arch_wrap">
+        <div class="preloader_arch_1"></div>
+        <div class="preloader_arch_2"></div>
+      </div>
+
+      <div class="preloader_ctn">
+        <div class="preloader_top">
+          <svg class="preloader_rosette" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M32 6 C37 17, 37 25, 32 32 C27 25, 27 17, 32 6 Z" />
+            <path d="M32 58 C37 47, 37 39, 32 32 C27 39, 27 47, 32 58 Z" />
+            <path d="M6 32 C17 27, 25 27, 32 32 C25 37, 17 37, 6 32 Z" />
+            <path d="M58 32 C47 27, 39 27, 32 32 C39 37, 47 37, 58 32 Z" />
+            <circle cx="32" cy="32" r="3" fill="currentColor" />
+            <path d="M16 16 L24 24 M48 16 L40 24 M16 48 L24 40 M48 48 L40 40" stroke-linecap="round" />
+          </svg>
+        </div>
+
+        <div class="preloader_mid">
+          <div class="preloader_flank c1">KHASI</div>
+          <div class="preloader_logo">
+            <div class="h2">JAKA</div>
+            <div class="h2">SHILLONG</div>
+            <div class="preloader_logo_a a2">Meghalaya</div>
+          </div>
+          <div class="preloader_flank c1">HILLS</div>
+        </div>
+
+        <div class="preloader_bot">
+          <div class="preloader_progress_fill">
+            <div class="preloader_progress_track"></div>
+          </div>
+          <div class="preloader_telemetry">
+            <div class="preloader_counter l2"><span data-preloader-counter>00</span>%</div>
+            <div class="preloader_coords l2">25°34'44"N · 91°53'36"E</div>
+            <div class="l2">JAKA SHILLONG REAL ESTATE</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Route Transition Curtain -->
+    <div class="route-curtain" data-route-curtain aria-hidden="true"></div>
+
+    <!-- Fixed Header -->
+    <header class="site-header" data-theme-target>
+      <a href="#hero" class="header-logo" aria-label="JAKA Shillong Real Estate Home">
+        <svg class="header-logo_ring" viewBox="0 0 120 120" fill="none">
+          <defs>
+            <path id="logoCirclePath" d="M 60,60 m -44,0 a 44,44 0 1,1 88,0 a 44,44 0 1,1 -88,0" />
+          </defs>
+          <text fill="currentColor" font-size="8.2" font-weight="700" letter-spacing="3.2">
+            <textPath href="#logoCirclePath">JAKA SHILLONG · REAL ESTATE · </textPath>
+          </text>
+        </svg>
+        <svg class="header-logo_center" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M32 6 C37 17, 37 25, 32 32 C27 25, 27 17, 32 6 Z" />
+          <path d="M32 58 C37 47, 37 39, 32 32 C27 39, 27 47, 32 58 Z" />
+          <path d="M6 32 C17 27, 25 27, 32 32 C25 37, 17 37, 6 32 Z" />
+          <path d="M58 32 C47 27, 39 27, 32 32 C39 37, 47 37, 58 32 Z" />
+        </svg>
+      </a>
+
+      <nav class="header-nav" aria-label="Primary">
+        <a href="./properties.html" class="nav-primary-link">
+          <span class="nav-line">SELECT</span>
+          <span class="nav-line">A PROPERTY</span>
+        </a>
+        <div class="nav-secondary-links">
+          <button type="button" class="nav-item-btn l2" data-modal-cta-open>
+            <span class="roll-stack"><span>BOOK A CALL</span><span>BOOK A CALL</span></span>
+          </button>
+          <a href="./contact.html" class="nav-item-btn l2">
+            <span class="roll-stack"><span>CONTACT</span><span>CONTACT</span></span>
+          </a>
+        </div>
+      </nav>
+
+      <button type="button" class="btn-menu l1" data-menu-toggle aria-expanded="false" aria-label="Toggle Menu">
+        <span>MENU</span>
+        <span class="btn-menu_dots" aria-hidden="true"><span></span><span></span></span>
+      </button>
+    </header>
+
+    <!-- Left-Margin Scroll Telemetry -->
+    <aside class="scroll-telemetry" data-s-bar data-theme-target aria-label="Scroll progress">
+      <div style="display:flex; flex-direction:column; align-items:center;">
+        <div class="s-bar_track">
+          <div class="s-bar_thumb"></div>
+        </div>
+        <div class="s-bar_label" data-s-bar-label>00</div>
+      </div>
+      <div class="s-down">
+        <span class="s-down_txt l2">SCROLL</span>
+        <span class="s-down_arrow"></span>
+      </div>
+    </aside>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="modal-menu" data-modal-menu aria-hidden="true">
+      <div class="modal-menu_head">
+        <div class="a2" style="color:var(--ink-white); transform:rotate(-8deg);">The</div>
+        <div class="h2" style="color:var(--ink-white);">Menu</div>
+      </div>
+      <nav class="modal-menu_list">
+        <a href="./index.html" class="modal-menu_link" data-menu-close>Home</a>
+        <a href="./properties.html" class="modal-menu_link" data-menu-close>Select a Property</a>
+        <button type="button" class="modal-menu_link" data-modal-cta-open>Book a Call</button>
+        <a href="./contact.html" class="modal-menu_link" data-menu-close>Contact</a>
+      </nav>
+      <div class="modal-menu_foot l2">
+        <span>+91 98622 15517</span>
+        <span>@JAKA_SHILLONG_REALESTATE</span>
+      </div>
+    </div>
+
+    <main>
+      <!-- SECTION 0: HERO -->
+      <section id="hero" class="hero-scroll-area" data-surface="dark">
+        <div class="hero-w" data-hero>
+          <div class="hero-bg-layer">
+            <img class="hero-bg-img is-day" src="./assets/hero-day.webp" alt="Shillong Assam-type heritage residence in daylight" />
+            <img class="hero-bg-img is-night" src="./assets/hero-night.webp" alt="Shillong Assam-type heritage residence illuminated at twilight" />
+          </div>
+          <div class="hero-bg-scrim"></div>
+
+          <!-- 3 Interactive Architectural Target Pins -->
+          <div class="pin-wrap" data-pin-wrap style="left:36%; top:59%;">
+            <span class="pin_pulse"></span>
+            <button type="button" class="pin_ring" data-pin-btn aria-label="Khasi Stone and Timber details">
+              <span class="pin_dot"></span>
+            </button>
+            <div class="floating-tip-card">
+              <button type="button" class="floating-tip-card_close" data-pin-close aria-label="Close">×</button>
+              <div class="l2" style="color:var(--ink-navy-muted); margin-bottom:6px;">ARCHITECTURE</div>
+              <h3 class="h6" style="margin-bottom:8px;">Khasi Stone &amp; Timber</h3>
+              <p class="p2" style="color:var(--ink-navy-muted);">Steep maroon corrugated roofs shed Meghalaya monsoons while dressed Khasi stone plinths and ekra walls endure highland ridges.</p>
+            </div>
+          </div>
+
+          <div class="pin-wrap" data-pin-wrap style="left:58%; top:46%;">
+            <span class="pin_pulse"></span>
+            <button type="button" class="pin_ring" data-pin-btn aria-label="Highland Light and UPVC details">
+              <span class="pin_dot"></span>
+            </button>
+            <div class="floating-tip-card">
+              <button type="button" class="floating-tip-card_close" data-pin-close aria-label="Close">×</button>
+              <div class="l2" style="color:var(--ink-navy-muted); margin-bottom:6px;">UPVC WINDOW SYSTEMS</div>
+              <h3 class="h6" style="margin-bottom:8px;">Highland Light &amp; UPVC</h3>
+              <p class="p2" style="color:var(--ink-navy-muted);">Weather-sealed multi-chamber UPVC casement glazing blocks monsoon chill while framing sweeping Shillong valley views.</p>
+            </div>
+          </div>
+
+          <div class="pin-wrap" data-pin-wrap style="left:16%; top:72%;">
+            <span class="pin_pulse"></span>
+            <button type="button" class="pin_ring" data-pin-btn aria-label="Private Sanctuary details">
+              <span class="pin_dot"></span>
+            </button>
+            <div class="floating-tip-card">
+              <button type="button" class="floating-tip-card_close" data-pin-close aria-label="Close">×</button>
+              <div class="l2" style="color:var(--ink-navy-muted); margin-bottom:6px;">PRIVATE GROUNDS</div>
+              <h3 class="h6" style="margin-bottom:8px;">Your Private Sanctuary</h3>
+              <p class="p2" style="color:var(--ink-navy-muted);">Terraced geranium courtyards and pine-bordered holdings tailored for serene family living or Airbnb stays.</p>
+            </div>
+          </div>
+
+          <div class="hero-s">
+            <div class="hero-title-group">
+              <h1 class="hero-title h1 a-center">JAKA</h1>
+              <div class="h1 a-center" style="color:var(--ink-white);">SHILLONG</div>
+              <h2 class="hero-script a2 a-center">Meghalaya</h2>
+            </div>
+
+            <div class="hero-sub-row">
+              <div class="hero-sub h5 is-left">LAND &amp; HOMES</div>
+              <div class="hero-mode-tabs">
+                <button type="button" class="hero-mode-btn l1 is-active" data-hero-mode="day">BY DAY</button>
+                <span class="hero-mode-divider" aria-hidden="true"></span>
+                <button type="button" class="hero-mode-btn l1" data-hero-mode="night">BY NIGHT</button>
+              </div>
+              <div class="hero-sub h5 is-right">TO RETURN TO</div>
+            </div>
+
+            <div class="hero-cta-wrap">
+              <a href="./properties.html" class="btn-circle" data-magnetic style="color:var(--ink-white);">
+                <svg class="btn-circle_svg" viewBox="0 0 216 216">
+                  <circle class="btn-circle_track" cx="108" cy="108" r="103.5" />
+                  <circle class="btn-circle_arc" cx="108" cy="108" r="103.5" />
+                </svg>
+                <span class="btn-circle_label l2">VIEW AVAILABLE<br />PROPERTIES</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 1: POWDER-SKY ARCH PORTAL INTRO -->
+      <section class="arch-intro-band" data-surface="powder">
+        <div class="arch-portal-cap">
+          <div class="l1" style="margin-top:var(--u-24);">THREE REASONS TO CHOOSE JAKA</div>
+
+          <div class="arch-intro-flanks">
+            <span class="c1">KHASI</span>
+            <svg class="arch-intro-rosette" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M32 6 C37 17, 37 25, 32 32 C27 25, 27 17, 32 6 Z" />
+              <path d="M32 58 C37 47, 37 39, 32 32 C27 39, 27 47, 32 58 Z" />
+              <path d="M6 32 C17 27, 25 27, 32 32 C25 37, 17 37, 6 32 Z" />
+              <path d="M58 32 C47 27, 39 27, 32 32 C39 37, 47 37, 58 32 Z" />
+            </svg>
+            <span class="c1">HILLS</span>
+          </div>
+
+          <div>
+            <div class="arch-intro-line"></div>
+            <p class="l1 reg">A PLACE TO ROOT — TO RETURN<br />SEASON AFTER SEASON</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 2/3: 3-SLIDE EDITORIAL VALUE CAROUSEL -->
+      <section class="value-carousel-section" data-surface="powder" data-value-carousel>
+        <h3 class="editorial-h1 h1 a-center" data-vc-title>Real-Life Location</h3>
+        <div class="value-slide-media">
+          <img data-vc-img src="./assets/courtyard-quote.webp" alt="Sunlit Shillong Assam-type stone and pine residence" />
+        </div>
+        <div class="slider-nav-bar">
+          <button type="button" class="slider-arrow p1" data-vc-prev aria-label="Previous slide">&lt;</button>
+          <span class="l1" data-vc-cur>1</span>
+          <div class="slider-progress-track"><div class="slider-progress-fill" data-vc-fill></div></div>
+          <span class="l1" data-vc-next>2</span>
+          <button type="button" class="slider-arrow p1" data-vc-next-btn aria-label="Next slide">&gt;</button>
+        </div>
+        <p class="value-slide-copy p1" data-vc-desc></p>
+        <div class="a-center l1">DESIGNED AROUND HIGHLAND LIVING,<br />NOT CROWDED COMPLEXES</div>
+      </section>
+
+      <!-- SECTION 4: FULL-BLEED COURTYARD QUOTE -->
+      <section class="quote-section" data-surface="dark">
+        <div class="quote-bg">
+          <img src="./assets/courtyard-quote.webp" alt="Assam-type stone and timber veranda with geranium courtyard in Shillong" />
+        </div>
+        <div class="quote-content">
+          <h4 class="h5" style="color:var(--ink-white);">“In Shillong, a home is shaped by Khasi stone, pitched maroon iron, pine wind, and quiet courtyard steps — grounding modern comfort directly into the hills.”</h4>
+          <div class="quote-author l1">ADVISORY TEAM · JAKA SHILLONG REAL ESTATE</div>
+        </div>
+      </section>
+
+      <!-- SECTION 5: THE CONCEPT + HORIZONTAL PINNED SEQUENCE -->
+      <section class="concept-section" data-surface="cream" data-concept-area>
+        <img class="blossom-float is-top-left" src="./assets/blossom-accent.png" alt="" aria-hidden="true" />
+        <img class="blossom-float is-right" src="./assets/blossom-accent.png" alt="" aria-hidden="true" />
+
+        <div class="concept-header">
+          <h2 class="concept-kicker l1">THE CONCEPT</h2>
+          <h3 class="concept-lead h4">JAKA SHILLONG CONNECTS OVER 687 VERIFIED PLOTS, HILLSIDE HOMES &amp; HIGHLAND VIEWS ACROSS EAST KHASI HILLS</h3>
+          <p class="concept-body p1">Rooted in local Khasi heritage (“Jaka” meaning land), our portfolio pairs clear roadside plots, solar-equipped Assam-type cottages, and dedicated UPVC architectural window solutions across Shillong’s cleanest green corridors.</p>
+        </div>
+
+        <div class="loc-scroll-area">
+          <div class="loc-scroll-track" data-concept-track>
+            <div class="loc-panel">
+              <h4 class="concept-country c1">MEGHALAYA</h4>
+              <div class="h1" style="color:var(--ink-navy);">NEW SHILLONG</div>
+              <div class="h5" style="color:var(--ink-navy);">BETWEEN MAWLAI, LAITKOR &amp; UMSAW</div>
+            </div>
+
+            <div class="loc-panel loc-panel-split">
+              <div class="loc-panel-img">
+                <img src="./assets/space-terrace.webp" alt="Sunlit elevated terrace overlooking Khasi Hills" />
+              </div>
+              <div>
+                <div class="l1" style="margin-bottom:var(--u-12);">ABODE OF CLOUDS</div>
+                <h4 class="h4" style="margin-bottom:var(--u-16);">BUILT FOR MONSOON &amp; SUNLIGHT</h4>
+                <p class="p1" style="color:var(--ink-navy-muted); margin-bottom:var(--u-24);">From NEHU campus plots in Mawkynroh and Mawtawar to tranquil hilltop ridges in Laitkor, Tynring, and Mawkhanu — every parcel is inspected for approach width, natural drainage, and ridge orientation.</p>
+                <a href="./properties.html" class="btn-pill"><span class="btn-pill_text l1">EXPLORE LISTINGS</span></a>
+              </div>
+            </div>
+
+            <div class="loc-panel">
+              <div class="h3" style="color:var(--ink-navy);">THE HILLS YOU WANTED</div>
+              <div class="a1" style="color:var(--ink-navy); margin:-0.25em 0; transform:rotate(-6deg);">yours</div>
+              <div class="h3" style="color:var(--ink-navy);">THIS SEASON</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="shillong-distance-curve">
+          <div class="distance-nodes">
+            <div class="distance-node"><span class="l1">MAWLAI NEHU</span><span class="p2">5 MIN</span><span class="distance-dot"></span></div>
+            <div class="distance-node"><span class="l1">LANGKYRDING</span><span class="p2">8 MIN</span><span class="distance-dot"></span></div>
+            <div class="distance-node"><span class="l1">LAITKOR RIDGE</span><span class="p2">12 MIN</span><span class="distance-dot"></span></div>
+            <div class="distance-node"><span class="l1">LUMKHYRIEM</span><span class="p2">10 MIN</span><span class="distance-dot"></span></div>
+            <div class="distance-node"><span class="l1">MAWKHANU STADIUM</span><span class="p2">15 MIN</span><span class="distance-dot"></span></div>
+            <div class="distance-node"><span class="l1">UMROI AIRPORT</span><span class="p2">30 MIN</span><span class="distance-dot"></span></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 6: AERIAL MASTER PLAN + CLOUDS + DRAG PAN + SITE CALLOUTS -->
+      <section class="aerial-section" data-surface="dark">
+        <div class="loc-w_over-grad"></div>
+        <div class="clouds-marquee" aria-hidden="true">
+          <img src="./assets/mist-cloud.png" alt="" />
+          <img src="./assets/mist-cloud.png" alt="" />
+        </div>
+
+        <div class="aerial-viewport" data-aerial-viewport>
+          <div class="aerial-canvas" data-aerial-canvas>
+            <img src="./assets/shillong-aerial.webp" alt="Aerial panoramic master view of Shillong and New Shillong, Meghalaya" />
+
+            <!-- Clickable Shillong Site Callouts -->
+            <div class="pin-wrap" data-aerial-pin style="left:29%; top:46%;">
+              <span class="pin_pulse"></span>
+              <button type="button" class="pin_ring" data-pin-btn aria-label="Langkyrding Shyiap 3-storey solar villa">
+                <span class="pin_dot"></span>
+              </button>
+              <div class="floating-tip-card">
+                <button type="button" class="floating-tip-card_close" data-pin-close aria-label="Close">×</button>
+                <div class="l2" style="color:var(--ink-navy-muted); margin-bottom:4px;">SITE 01 · LANGKYRDING SHYIAP</div>
+                <h3 class="h6" style="margin-bottom:6px;">3-Storey Solar Villa</h3>
+                <p class="p2" style="color:var(--ink-navy-muted); margin-bottom:10px;">2,500 sq.ft. · Full solar backup, water connection &amp; Airbnb-ready ridge view.</p>
+                <a href="./properties.html?type=house" class="l2" style="text-decoration:underline;">VIEW RESIDENCE →</a>
+              </div>
+            </div>
+
+            <div class="pin-wrap" data-aerial-pin style="left:46%; top:39%;">
+              <span class="pin_pulse"></span>
+              <button type="button" class="pin_ring" data-pin-btn aria-label="Mawlai Mawkynroh NEHU plot">
+                <span class="pin_dot"></span>
+              </button>
+              <div class="floating-tip-card">
+                <button type="button" class="floating-tip-card_close" data-pin-close aria-label="Close">×</button>
+                <div class="l2" style="color:var(--ink-navy-muted); margin-bottom:4px;">SITE 02 · MAWLAI MAWKYNROH</div>
+                <h3 class="h6" style="margin-bottom:6px;">NEHU Roadside Plot</h3>
+                <p class="p2" style="color:var(--ink-navy-muted); margin-bottom:10px;">2,300 sq.ft. · Direct main-road parcel minutes from NEHU campus.</p>
+                <a href="./properties.html?type=plot" class="l2" style="text-decoration:underline;">VIEW PLOTS →</a>
+              </div>
+            </div>
+
+            <div class="pin-wrap" data-aerial-pin style="left:64%; top:55%;">
+              <span class="pin_pulse"></span>
+              <button type="button" class="pin_ring" data-pin-btn aria-label="Laitkor Mawrie plot">
+                <span class="pin_dot"></span>
+              </button>
+              <div class="floating-tip-card">
+                <button type="button" class="floating-tip-card_close" data-pin-close aria-label="Close">×</button>
+                <div class="l2" style="color:var(--ink-navy-muted); margin-bottom:4px;">SITE 03 · LAITKOR MAWRIE</div>
+                <h3 class="h6" style="margin-bottom:6px;">Laitkor Ridge Plot</h3>
+                <p class="p2" style="color:var(--ink-navy-muted); margin-bottom:10px;">1,920 sq.ft. · ₹700/sq.ft. negotiable near Presbyterian Church.</p>
+                <a href="./properties.html?type=plot" class="l2" style="text-decoration:underline;">VIEW PLOTS →</a>
+              </div>
+            </div>
+
+            <div class="pin-wrap" data-aerial-pin style="left:78%; top:36%;">
+              <span class="pin_pulse"></span>
+              <button type="button" class="pin_ring" data-pin-btn aria-label="Mawlai Umsaw Damsite viewpoint">
+                <span class="pin_dot"></span>
+              </button>
+              <div class="floating-tip-card">
+                <button type="button" class="floating-tip-card_close" data-pin-close aria-label="Close">×</button>
+                <div class="l2" style="color:var(--ink-navy-muted); margin-bottom:4px;">SITE 04 · MAWLAI UMSAW</div>
+                <h3 class="h6" style="margin-bottom:6px;">Damsite View Point</h3>
+                <p class="p2" style="color:var(--ink-navy-muted); margin-bottom:10px;">Hilltop scenic land starting at ₹90/sq.ft. above the valley mist.</p>
+                <a href="./properties.html?type=viewpoint" class="l2" style="text-decoration:underline;">VIEW LAND →</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="aerial-hud">
+            <div class="aerial-hud-top">
+              <div>
+                <h3 class="l1">NEW SHILLONG, EAST KHASI HILLS</h3>
+                <h4 class="p1">Shillong Highlands</h4>
+                <h5 class="p1">Meghalaya, India</h5>
+              </div>
+              <div class="l2" style="text-align:right;">25°34'44"N · 91°53'36"E<br />4 ACTIVE SITE PINS</div>
+            </div>
+
+            <div class="aerial-drag-bar">
+              <div class="aerial-drag-badge l2">← DRAG TO PAN SHILLONG CORRIDORS →</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 7: TYPOLOGY SHOWCASE CAROUSEL -->
+      <section class="typology-section" data-surface="powder" data-typology-carousel>
+        <div class="typology-grid">
+          <div class="typology-specs">
+            <div>
+              <div class="l1 reg" data-ty-ka>STOREYS</div>
+              <div class="h5" data-ty-va>3 LEVELS</div>
+            </div>
+            <div>
+              <div class="l1 reg" data-ty-kb>FOOTPRINT</div>
+              <div class="h5" data-ty-vb>2,500 SQ.FT.</div>
+            </div>
+          </div>
+
+          <div class="typology-media">
+            <img data-ty-img src="./assets/typology-house.webp" alt="Hillside Homes in Shillong" />
+          </div>
+
+          <div class="typology-cta-col">
+            <p class="p1" data-ty-desc></p>
+            <a data-ty-cta href="./properties.html?type=house" class="btn-pill">
+              <span class="btn-pill_text l1" data-ty-cta-text>EXPLORE HILLSIDE HOMES</span>
+            </a>
+          </div>
+        </div>
+
+        <h3 class="typology-title h2" data-ty-title>Hillside Homes</h3>
+
+        <div class="slider-nav-bar">
+          <button type="button" class="slider-arrow p1" data-ty-prev aria-label="Previous typology">&lt;</button>
+          <span class="l1" data-ty-cur>1</span>
+          <div class="slider-progress-track"><div class="slider-progress-fill" data-ty-fill></div></div>
+          <span class="l1" data-ty-next>2</span>
+          <button type="button" class="slider-arrow p1" data-ty-next-btn aria-label="Next typology">&gt;</button>
+        </div>
+      </section>
+
+      <!-- SECTION 8: SCALE & LAYOUT STATEMENT -->
+      <section class="scale-section" data-surface="powder">
+        <div class="arch-intro-line"></div>
+        <div class="l1 reg">A PLACE TO LIVE — TO RETURN SEASON AFTER SEASON</div>
+        <h3 class="scale-statement h4">HOLDINGS RANGE FROM 1,920 TO 6,000+ SQ.FT., OFFERING COMPACT ROADSIDE PLOTS, 3-STOREY SOLAR RESIDENCES AND SCENIC HILLTOP VIEWPOINTS.</h3>
+      </section>
+
+      <!-- SECTION 9: STICKY AMENITIES SWITCHER -->
+      <section class="amen-section" data-surface="dark" data-amenities>
+        <div class="amen-bg">
+          <img src="./assets/amenities-twilight.webp" alt="Shillong Assam-type residence at twilight" />
+        </div>
+        <div class="amen-inner">
+          <div class="amen-detail">
+            <h3 class="l1" data-amen-title>ROAD &amp; CAMPUS ACCESS</h3>
+            <h4 class="h5" data-amen-desc>Selected holdings within minutes of NEHU, Mawkhanu Stadium, Acropolis, Woodland Institute, and New Shillong Bypass corridors.</h4>
+            <div>
+              <button type="button" class="btn-pill" data-modal-cta-open>
+                <span class="btn-pill_text l1">BOOK A CALL NOW</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="amen-tabs-list" role="tablist" aria-label="Property features">
+            <button type="button" class="amen-tab l1 is-active" data-amen-idx="0">Road &amp; Campus Access</button>
+            <button type="button" class="amen-tab l1" data-amen-idx="1">Solar &amp; Water Ready</button>
+            <button type="button" class="amen-tab l1" data-amen-idx="2">UPVC Glazing Systems</button>
+            <button type="button" class="amen-tab l1" data-amen-idx="3">Airbnb &amp; Investment Fit</button>
+            <button type="button" class="amen-tab l1" data-amen-idx="4">Highland Landscaping</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 10: THE SPACE TO LIVE IN + 4-SLIDE GALLERY -->
+      <section class="space-section" data-surface="cream">
+        <div class="space-heading-wrap">
+          <h2 class="h1 a-center">THE SPACE TO</h2>
+          <h3 class="space-script a1 a-center">Live in</h3>
+        </div>
+
+        <div class="space-columns">
+          <div>
+            <div class="space-burgundy-frame">
+              <img src="./assets/space-garden.webp" alt="Shillong Khasi stone courtyard garden with terracotta geraniums" />
+            </div>
+            <h4 class="l1" style="margin-bottom:var(--u-12);">HIGHLAND HIGHLIGHTS INCLUDE:</h4>
+            <div class="space-upgrades p1">
+              <span>• Full solar power readiness &amp; reliable water connections</span>
+              <span>• Weather-sealed UPVC window &amp; balcony door glazing</span>
+              <span>• Direct roadside &amp; 35 ft approach across key wards</span>
+            </div>
+          </div>
+
+          <div>
+            <img class="space-right-img" src="./assets/space-terrace.webp" alt="Elevated Shillong terrace looking out onto misty pine hills" />
+            <h4 class="h5" style="margin-bottom:var(--u-16);">EVERY SITE AND HOME IS SELECTED FOR LASTING VALUE AND HIGHLAND COMFORT</h4>
+            <p class="p1" style="color:var(--ink-navy-muted); margin-bottom:var(--u-24);">From stepped Khasi stone retaining walls and steep corrugated roofs built for monsoon resilience to bright pine interiors and unobstructed valley vistas — every property balances character with utility.</p>
+            <a href="./properties.html" class="btn-pill"><span class="btn-pill_text l1">VIEW AVAILABLE PROPERTIES</span></a>
+          </div>
+        </div>
+
+        <div class="space-gallery-wrap" data-space-gallery>
+          <div class="space-gallery-frame">
+            <img data-sg-img src="./assets/gallery-1.webp" alt="Shillong pine living room with UPVC mountain windows" />
+          </div>
+          <div class="slider-nav-bar" style="width:100%;">
+            <button type="button" class="slider-arrow p1" data-sg-prev aria-label="Previous gallery photo">&lt;</button>
+            <span class="l1"><span data-sg-cur>1</span> / <span data-sg-tot>4</span></span>
+            <div class="slider-progress-track"><div class="slider-progress-fill" data-sg-fill></div></div>
+            <p class="p2" data-sg-caption style="max-width:50%; text-align:right;"></p>
+            <button type="button" class="slider-arrow p1" data-sg-next aria-label="Next gallery photo">&gt;</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 11: ARCHITECTURE -->
+      <section class="arch-showcase" data-surface="cream">
+        <h2 class="h1 a-center">ARCHITECTURE</h2>
+        <div class="arch-showcase-media">
+          <img src="./assets/architecture-hero.webp" alt="Contemporary Meghalaya stone and timber residence" />
+          <div class="arch-showcase-overlay">
+            <h3 class="h5" style="color:var(--ink-white); max-width:calc(820rem / var(--scale-ratio));">MEGHALAYA HOMES BALANCE ASSAM-TYPE HERITAGE WARMTH WITH MODERN SOLAR &amp; UPVC ENGINEERING</h3>
+            <div class="l1">SHILLONG VERNACULAR · UPVC GLAZING · KHASI STONE MASONRY</div>
+            <button type="button" class="btn-pill" data-modal-cta-open><span class="btn-pill_text l1">BOOK A CALL NOW</span></button>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 12: CREDENTIALS ACCORDION -->
+      <section class="credentials-section" data-surface="cream">
+        <img class="blossom-float is-top-left" src="./assets/blossom-accent.png" alt="" aria-hidden="true" />
+        <img class="blossom-float is-right" src="./assets/blossom-accent.png" alt="" aria-hidden="true" />
+        <div class="a-center l1 reg">A PLACE TO ROOT — TO RETURN SEASON AFTER SEASON</div>
+
+        <div class="accordion-list">
+          <article class="accordion-card is-open" data-accordion-item>
+            <div class="accordion-head">
+              <h4 class="accordion-title h3">AGENCY</h4>
+              <span class="accordion-plus" aria-hidden="true">+</span>
+            </div>
+            <div class="accordion-body">
+              <div class="accordion-body-inner">
+                <div class="l1" style="padding-top:var(--u-16);">JAKA SHILLONG REAL ESTATE (@JAKA_SHILLONG_REALESTATE)</div>
+                <p class="p1">Based in Shillong, Meghalaya — trusted by 9,600+ community followers across 687+ land, home, commercial, and rental showcases.</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="accordion-card" data-accordion-item>
+            <div class="accordion-head">
+              <h4 class="accordion-title h3">BUY &amp; SELL</h4>
+              <span class="accordion-plus" aria-hidden="true">+</span>
+            </div>
+            <div class="accordion-body">
+              <div class="accordion-body-inner">
+                <div class="l1" style="padding-top:var(--u-16);">LAND · HOUSES · AIRBNB · UPVC WINDOWS</div>
+                <p class="p1">Direct buying and selling assistance across Shillong and New Shillong, plus dedicated architectural UPVC window fitting for highland homes.</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="accordion-card" data-accordion-item>
+            <div class="accordion-head">
+              <h4 class="accordion-title h3">VERIFIED CORRIDORS</h4>
+              <span class="accordion-plus" aria-hidden="true">+</span>
+            </div>
+            <div class="accordion-body">
+              <div class="accordion-body-inner">
+                <div class="l1" style="padding-top:var(--u-16);">MAWLAI · LAITKOR · LANGKYRDING · TYNRING · MAWKHANU</div>
+                <p class="p1">Active residential plots and move-in homes near NEHU, Acropolis, Woodland Institute, Mawkhanu Stadium, and New Shillong Bypass.</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="accordion-card" data-accordion-item>
+            <div class="accordion-head">
+              <h4 class="accordion-title h3">2026</h4>
+              <span class="accordion-plus" aria-hidden="true">+</span>
+            </div>
+            <div class="accordion-body">
+              <div class="accordion-body-inner">
+                <div class="l1" style="padding-top:var(--u-16);">ON-SITE VISITS · +91 98622 15517</div>
+                <p class="p1">Walk any plot or hillside residence in person. Call or WhatsApp directly to arrange a guided viewing across Shillong.</p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- SECTION 13: PRE-FOOTER CTA -->
+      <section class="prefooter-section" data-surface="dark">
+        <div class="prefooter-bg">
+          <img src="./assets/space-terrace.webp" alt="Shillong rooftop valley vista" />
+        </div>
+        <div class="prefooter-inner">
+          <p class="p1" style="max-width:calc(520rem / var(--scale-ratio)); color:var(--ink-white-muted);">A brief call is enough to match the right Shillong plot or hillside home to your plans — whether a family residence, highland getaway, or long-term land investment.</p>
+          <h2 class="h1 a-center" style="color:var(--ink-white);">PERFECT HILL VIEWS</h2>
+          <h3 class="h4 a-center" style="color:var(--ink-white);">FROM HIGHLAND TERRACES</h3>
+          <a href="./properties.html" class="btn-circle" data-magnetic style="color:var(--ink-white); margin-top:var(--u-24);">
+            <svg class="btn-circle_svg" viewBox="0 0 216 216">
+              <circle class="btn-circle_track" cx="108" cy="108" r="103.5" />
+              <circle class="btn-circle_arc" cx="108" cy="108" r="103.5" />
+            </svg>
+            <span class="btn-circle_label l2">VIEW AVAILABLE<br />PROPERTIES</span>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <!-- SECTION 14: FOOTER -->
+    <footer class="site-footer" data-surface="dark">
+      <div class="footer_top">
+        <button type="button" class="footer_to-top l2" data-scroll-top>TO TOP ↑</button>
+      </div>
+
+      <div class="footer_center">
+        <svg class="footer_rosette" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.5">
+          <path d="M32 6 C37 17, 37 25, 32 32 C27 25, 27 17, 32 6 Z" />
+          <path d="M32 58 C37 47, 37 39, 32 32 C27 39, 27 47, 32 58 Z" />
+          <path d="M6 32 C17 27, 25 27, 32 32 C25 37, 17 37, 6 32 Z" />
+          <path d="M58 32 C47 27, 39 27, 32 32 C39 37, 47 37, 58 32 Z" />
+        </svg>
+        <a href="tel:+919862215517" class="footer_phone">+91 98622 15517</a>
+        <div class="footer_address l2">
+          <span>BASE IN SHILLONG, MEGHALAYA, INDIA</span>
+          <a href="https://www.instagram.com/jaka_shillong_realestate" target="_blank" rel="noopener" style="text-decoration:underline;">INSTAGRAM · @JAKA_SHILLONG_REALESTATE</a>
+        </div>
+      </div>
+
+      <div class="footer_bottom l2">
+        <div class="footer_legal">
+          <span>JAKA SHILLONG REAL ESTATE. ©2026 ALL RIGHTS RESERVED</span>
+          <div class="footer_legal_links">
+            <button type="button" class="l2" data-legal-open="privacy">PRIVACY POLICY</button>
+            <button type="button" class="l2" data-legal-open="terms">TERMS OF USE</button>
+          </div>
+        </div>
+        <div class="footer_credits">
+          <span>MEGHALAYA LAND &amp; HOMES</span>
+          <span>25°34'44"N · 91°53'36"E</span>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Cookie Card -->
+    <aside class="cookies" data-cookies aria-label="Cookie preference">
+      <div class="cookies_card">
+        <div class="cookies_card_title">Cookies</div>
+        <p class="cookies_card_copy l2">THIS WEBSITE USES COOKIES TO ENSURE YOU GET THE BEST EXPERIENCE ON THIS SITE.</p>
+        <div class="cookies_card_btns">
+          <button type="button" class="cookies_btn" data-cookies-btn="accepted">ACCEPT</button>
+          <span>/</span>
+          <button type="button" class="cookies_btn" data-cookies-btn="declined">DECLINE</button>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Book a Call Modal -->
+    <div class="modal" data-modal-cta aria-hidden="true" role="dialog" aria-modal="true" aria-label="Book a Call">
+      <div class="modal_over" data-modal-cta-close></div>
+      <div class="modal_cta_c">
+        <button type="button" class="modal_cta_close" data-modal-cta-close aria-label="Close modal">×</button>
+        <div class="modal_cta_l">
+          <div class="modal_cta_a a2">Book a call</div>
+          <p class="l2" style="max-width:190px; color:var(--ink-navy);">LEAVE YOUR DETAILS AND WE WILL GET BACK TO YOU WITHIN 24 HOURS.</p>
+        </div>
+        <div class="modal_cta_mid">
+          <div class="modal_cta_mid_line"></div>
+          <svg class="modal_cta_mid_logo" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M32 6 C37 17, 37 25, 32 32 C27 25, 27 17, 32 6 Z" />
+            <path d="M32 58 C37 47, 37 39, 32 32 C27 39, 27 47, 32 58 Z" />
+            <path d="M6 32 C17 27, 25 27, 32 32 C25 37, 17 37, 6 32 Z" />
+            <path d="M58 32 C47 27, 39 27, 32 32 C39 37, 47 37, 58 32 Z" />
+          </svg>
+          <div class="modal_cta_mid_line"></div>
+        </div>
+        <form class="modal_cta_r">
+          <div>
+            <div class="modal_form_row"><label class="l2" for="call-name">NAME:</label><input id="call-name" name="name" type="text" required /></div>
+            <div class="modal_form_row"><label class="l2" for="call-email">EMAIL:</label><input id="call-email" name="email" type="email" /></div>
+            <div class="modal_form_row"><label class="l2" for="call-phone">PHONE:</label><input id="call-phone" name="phone" type="tel" required /></div>
+            <div class="modal_form_row"><label class="l2" for="call-msg">MESSAGE:</label><textarea id="call-msg" name="message" rows="2"></textarea></div>
+            <p class="p2" data-modal-status style="margin-top:var(--u-12); color:var(--ink-navy);"></p>
+          </div>
+          <div class="modal_form_foot">
+            <a data-modal-wa href="https://wa.me/919862215517" target="_blank" rel="noopener" class="p2" style="text-decoration:underline;">WhatsApp +91 98622 15517</a>
+            <button type="submit" class="btn-pill"><span class="btn-pill_text l1">SUBMIT</span></button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <!-- Legal Sheet Modal -->
+    <div class="modal" data-modal-legal aria-hidden="true" role="dialog" aria-modal="true">
+      <div class="modal_over" data-legal-close></div>
+      <div class="modal_cta_c" style="grid-template-columns:1fr; min-height:auto; max-width:560px;">
+        <button type="button" class="modal_cta_close" data-legal-close aria-label="Close">×</button>
+        <h3 class="h4" data-legal-title>Privacy Policy</h3>
+        <p class="p1" data-legal-body style="color:var(--ink-navy-muted);"></p>
+      </div>
+    </div>
+
+    <script type="module" src="./src/js/home.js"></script>
+  </body>
+</html>

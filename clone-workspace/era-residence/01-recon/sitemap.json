@@ -1,0 +1,7 @@
+{
+  "routes": [
+    "/",
+    "/apartments",
+    "/contact"
+  ]
+}

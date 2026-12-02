@@ -1,0 +1,57 @@
+{
+  "target": "https://www.era-residence.com",
+  "capturedAt": "2026-12-02T17:20:27.781Z",
+  "frameworks": [
+    "Webflow",
+    "GSAP + ScrollTrigger",
+    "Lenis",
+    "Barba.js"
+  ],
+  "viewports": {
+    "desktop": {
+      "width": 1920,
+      "height": 1080
+    },
+    "tablet": {
+      "width": 768,
+      "height": 1024
+    },
+    "mobile": {
+      "width": 375,
+      "height": 667
+    }
+  },
+  "breakpoints": [],
+  "pages": {
+    "home": {
+      "route": "/",
+      "title": "ERA Residence — Contemporary Mediterranean Residences in Estepona",
+      "docStats": {
+        "scrollWidth": 1920,
+        "innerWidth": 1920,
+        "scrollHeight": 31547
+      },
+      "headingCount": 59
+    },
+    "apartments": {
+      "route": "/apartments",
+      "title": "Apartments — ERA Residence Estepona",
+      "docStats": {
+        "scrollWidth": 1920,
+        "innerWidth": 1920,
+        "scrollHeight": 11309
+      },
+      "headingCount": 108
+    },
+    "contact": {
+      "route": "/contact",
+      "title": "Contact — ERA Residence",
+      "docStats": {
+        "scrollWidth": 1920,
+        "innerWidth": 1920,
+        "scrollHeight": 4649
+      },
+      "headingCount": 9
+    }
+  }
+}

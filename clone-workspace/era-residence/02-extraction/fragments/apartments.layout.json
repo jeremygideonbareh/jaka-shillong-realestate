@@ -1,0 +1,3309 @@
+{
+  "docStats": {
+    "scrollWidth": 1920,
+    "innerWidth": 1920,
+    "scrollHeight": 11309
+  },
+  "layoutNodes": [
+    {
+      "selector": "div.preloader.theme_on-dark",
+      "display": "block",
+      "position": "fixed",
+      "zIndex": "11000",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 2160
+      }
+    },
+    {
+      "selector": "div.preloader_ctn",
+      "display": "flex",
+      "position": "relative",
+      "zIndex": "1",
+      "flexDirection": "column",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      }
+    },
+    {
+      "selector": "div.s_logo",
+      "display": "flex",
+      "position": "relative",
+      "zIndex": "1",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "38.4px / 38.4px",
+      "rect": {
+        "x": 58,
+        "y": 58,
+        "w": 1805,
+        "h": 58
+      }
+    },
+    {
+      "selector": "div.logo_symbol.ico-48",
+      "display": "block",
+      "position": "relative",
+      "zIndex": "1",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 931,
+        "y": 58,
+        "w": 58,
+        "h": 58
+      }
+    },
+    {
+      "selector": "div.grid",
+      "display": "grid",
+      "position": "static",
+      "zIndex": "auto",
+      "flexDirection": "row",
+      "gridTemplateColumns": "163.203px 163.219px 163.203px 163.219px 163.203px 163.219px 163.219px 163.203px 163.219px 163.203px",
+      "gap": "0px / 19.2px",
+      "rect": {
+        "x": 58,
+        "y": 411,
+        "w": 1805,
+        "h": 258
+      }
+    },
+    {
+      "selector": "div.preloader_logo",
+      "display": "flex",
+      "position": "static",
+      "zIndex": "auto",
+      "flexDirection": "column",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 605,
+        "y": 411,
+        "w": 710,
+        "h": 258
+      }
+    },
+    {
+      "selector": "div.preloader_b",
+      "display": "flex",
+      "position": "static",
+      "zIndex": "auto",
+      "flexDirection": "column",
+      "gridTemplateColumns": "1fr 1fr",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 58,
+        "y": 669,
+        "w": 1805,
+        "h": 411
+      }
+    },
+    {
+      "selector": "div.grid",
+      "display": "grid",
+      "position": "static",
+      "zIndex": "auto",
+      "flexDirection": "row",
+      "gridTemplateColumns": "163.203px 163.219px 163.203px 163.219px 163.203px 163.219px 163.219px 163.203px 163.219px 163.203px",
+      "gap": "0px / 19.2px",
+      "rect": {
+        "x": 58,
+        "y": 831,
+        "w": 1805,
+        "h": 192
+      }
+    },
+    {
+      "selector": "div.s_title",
+      "display": "block",
+      "position": "relative",
+      "zIndex": "1",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 787,
+        "y": 831,
+        "w": 346,
+        "h": 192
+      }
+    },
+    {
+      "selector": "div.preloader_progress",
+      "display": "flex",
+      "position": "static",
+      "zIndex": "auto",
+      "flexDirection": "column",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 845,
+        "y": 831,
+        "w": 230,
+        "h": 115
+      }
+    },
+    {
+      "selector": "div.preloader_bg_arch",
+      "display": "flex",
+      "position": "absolute",
+      "zIndex": "2",
+      "flexDirection": "column",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 2160
+      }
+    },
+    {
+      "selector": "div.preloader_bg_arch_is-1",
+      "display": "block",
+      "position": "absolute",
+      "zIndex": "1",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": -185,
+        "y": -1020,
+        "w": 2291,
+        "h": 10498
+      }
+    },
+    {
+      "selector": "div.preloader_bg_arch_is-2",
+      "display": "block",
+      "position": "absolute",
+      "zIndex": "0",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": -275,
+        "y": -1124,
+        "w": 2470,
+        "h": 10706
+      }
+    },
+    {
+      "selector": "div.preloader_bg",
+      "display": "block",
+      "position": "absolute",
+      "zIndex": "0",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 2160
+      }
+    },
+    {
+      "selector": "div.preloader_bg_a",
+      "display": "block",
+      "position": "absolute",
+      "zIndex": "auto",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 29,
+        "y": 29,
+        "w": 1862,
+        "h": 1022
+      }
+    },
+    {
+      "selector": "div.preloader_bg_decor",
+      "display": "block",
+      "position": "absolute",
+      "zIndex": "auto",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 29,
+        "y": 29,
+        "w": 1862,
+        "h": 1022
+      }
+    },
+    {
+      "selector": "div.decor",
+      "display": "block",
+      "position": "absolute",
+      "zIndex": "auto",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 29,
+        "y": 29,
+        "w": 1862,
+        "h": 1022
+      }
+    },
+    {
+      "selector": "div.frame_l-tb.w-embed",
+      "display": "block",
+      "position": "absolute",
+      "zIndex": "1",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 14,
+        "y": 58,
+        "w": 29,
+        "h": 965
+      }
+    },
+    {
+      "selector": "div.frame_lt.w-embed",
+      "display": "block",
+      "position": "absolute",
+      "zIndex": "1",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 29,
+        "y": 29,
+        "w": 29,
+        "h": 29
+      }
+    },
+    {
+      "selector": "div.frame_t-lr.w-embed",
+      "display": "block",
+      "position": "absolute",
+      "zIndex": "1",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 58,
+        "y": 14,
+        "w": 1805,
+        "h": 29
+      }
+    },
+    {
+      "selector": "div.frame_rt.w-embed",
+      "display": "block",
+      "position": "absolute",
+      "zIndex": "1",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 1862,
+        "y": 29,
+        "w": 29,
+        "h": 29
+      }
+    },
+    {
+      "selector": "div.frame_r-tb.w-embed",
+      "display": "block",
+      "position": "absolute",
+      "zIndex": "1",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 1877,
+        "y": 58,
+        "w": 29,
+        "h": 965
+      }
+    },
+    {
+      "selector": "div.frame_rb.w-embed",
+      "display": "block",
+      "position": "absolute",
+      "zIndex": "1",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 1862,
+        "y": 1022,
+        "w": 29,
+        "h": 29
+      }
+    },
+    {
+      "selector": "div.frame_b-lr.w-embed",
+      "display": "block",
+      "position": "absolute",
+      "zIndex": "1",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 58,
+        "y": 1037,
+        "w": 1805,
+        "h": 29
+      }
+    },
+    {
+      "selector": "div.frame_lb.w-embed",
+      "display": "block",
+      "position": "absolute",
+      "zIndex": "1",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 29,
+        "y": 1022,
+        "w": 29,
+        "h": 29
+      }
+    },
+    {
+      "selector": "div.cookies",
+      "display": "block",
+      "position": "fixed",
+      "zIndex": "99",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 0,
+        "y": 591,
+        "w": 1920,
+        "h": 489
+      }
+    },
+    {
+      "selector": "div.grid",
+      "display": "grid",
+      "position": "static",
+      "zIndex": "auto",
+      "flexDirection": "row",
+      "gridTemplateColumns": "163.203px 163.219px 163.203px 163.219px 163.203px 163.219px 163.219px 163.203px 163.219px 163.203px",
+      "gap": "0px / 19.2px",
+      "rect": {
+        "x": 58,
+        "y": 591,
+        "w": 1805,
+        "h": 431
+      }
+    },
+    {
+      "selector": "div#w-node-a93c3093-e77a-7926-27af-e0a2d9898e16-d9898e13.cookies_card",
+      "display": "flex",
+      "position": "relative",
+      "zIndex": "auto",
+      "flexDirection": "column",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 1507,
+        "y": 581,
+        "w": 365,
+        "h": 451
+      }
+    },
+    {
+      "selector": "div.cookies_card_t",
+      "display": "flex",
+      "position": "relative",
+      "zIndex": "1",
+      "flexDirection": "column",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 1536,
+        "y": 610,
+        "w": 307,
+        "h": 230
+      }
+    },
+    {
+      "selector": "div.cookies_card_b",
+      "display": "block",
+      "position": "relative",
+      "zIndex": "1",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 1536,
+        "y": 883,
+        "w": 307,
+        "h": 120
+      }
+    },
+    {
+      "selector": "div.cookies_card_btn-list",
+      "display": "flex",
+      "position": "static",
+      "zIndex": "auto",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "9.6px / 9.6px",
+      "rect": {
+        "x": 1536,
+        "y": 969,
+        "w": 307,
+        "h": 34
+      }
+    },
+    {
+      "selector": "a.link.w-inline-block",
+      "display": "block",
+      "position": "relative",
+      "zIndex": "auto",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 1604,
+        "y": 969,
+        "w": 70,
+        "h": 34
+      }
+    },
+    {
+      "selector": "div.link_label",
+      "display": "block",
+      "position": "relative",
+      "zIndex": "auto",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 1604,
+        "y": 969,
+        "w": 70,
+        "h": 34
+      }
+    },
+    {
+      "selector": "div.link_label_text.is-2",
+      "display": "block",
+      "position": "absolute",
+      "zIndex": "auto",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 1604,
+        "y": 969,
+        "w": 70,
+        "h": 34
+      }
+    },
+    {
+      "selector": "a.link.w-inline-block",
+      "display": "block",
+      "position": "relative",
+      "zIndex": "auto",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 1698,
+        "y": 969,
+        "w": 78,
+        "h": 34
+      }
+    },
+    {
+      "selector": "div.link_label",
+      "display": "block",
+      "position": "relative",
+      "zIndex": "auto",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 1698,
+        "y": 969,
+        "w": 78,
+        "h": 34
+      }
+    },
+    {
+      "selector": "div.link_label_text.is-2",
+      "display": "block",
+      "position": "absolute",
+      "zIndex": "auto",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 1698,
+        "y": 969,
+        "w": 78,
+        "h": 34
+      }
+    },
+    {
+      "selector": "div.card_decor",
+      "display": "block",
+      "position": "absolute",
+      "zIndex": "0",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 1517,
+        "y": 591,
+        "w": 346,
+        "h": 431
+      }
+    },
+    {
+      "selector": "div.decor",
+      "display": "block",
+      "position": "absolute",
+      "zIndex": "auto",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 1517,
+        "y": 591,
+        "w": 346,
+        "h": 431
+      }
+    },
+    {
+      "selector": "div.frame_l-tb.w-variant-db77920b-274b-9558-1ced-34e87f5b7d94.w-embed",
+      "display": "block",
+      "position": "absolute",
+      "zIndex": "1",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 1507,
+        "y": 610,
+        "w": 19,
+        "h": 393
+      }
+    },
+    {
+      "selector": "div.frame_lt.w-variant-db77920b-274b-9558-1ced-34e87f5b7d94.w-embed",
+      "display": "block",
+      "position": "absolute",
+      "zIndex": "1",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 1517,
+        "y": 591,
+        "w": 19,
+        "h": 19
+      }
+    },
+    {
+      "selector": "div.frame_t-lr.w-variant-db77920b-274b-9558-1ced-34e87f5b7d94.w-embed",
+      "display": "block",
+      "position": "absolute",
+      "zIndex": "1",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 1536,
+        "y": 581,
+        "w": 307,
+        "h": 19
+      }
+    },
+    {
+      "selector": "div.frame_rt.w-variant-db77920b-274b-9558-1ced-34e87f5b7d94.w-embed",
+      "display": "block",
+      "position": "absolute",
+      "zIndex": "1",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 1843,
+        "y": 591,
+        "w": 19,
+        "h": 19
+      }
+    },
+    {
+      "selector": "div.frame_r-tb.w-variant-db77920b-274b-9558-1ced-34e87f5b7d94.w-embed",
+      "display": "block",
+      "position": "absolute",
+      "zIndex": "1",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 1853,
+        "y": 610,
+        "w": 19,
+        "h": 393
+      }
+    },
+    {
+      "selector": "div.frame_rb.w-variant-db77920b-274b-9558-1ced-34e87f5b7d94.w-embed",
+      "display": "block",
+      "position": "absolute",
+      "zIndex": "1",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 1843,
+        "y": 1003,
+        "w": 19,
+        "h": 19
+      }
+    },
+    {
+      "selector": "div.frame_b-lr.w-variant-db77920b-274b-9558-1ced-34e87f5b7d94.w-embed",
+      "display": "block",
+      "position": "absolute",
+      "zIndex": "1",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 1536,
+        "y": 1013,
+        "w": 307,
+        "h": 19
+      }
+    },
+    {
+      "selector": "div.frame_lb.w-variant-db77920b-274b-9558-1ced-34e87f5b7d94.w-embed",
+      "display": "block",
+      "position": "absolute",
+      "zIndex": "1",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 1517,
+        "y": 1003,
+        "w": 19,
+        "h": 19
+      }
+    },
+    {
+      "selector": "a.header-logo.w-inline-block.theme_on-light",
+      "display": "flex",
+      "position": "fixed",
+      "zIndex": "1200",
+      "flexDirection": "column",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 58,
+        "y": 58,
+        "w": 163,
+        "h": 163
+      }
+    },
+    {
+      "selector": "div.logo_symbol.header",
+      "display": "block",
+      "position": "relative",
+      "zIndex": "1",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 110,
+        "y": 110,
+        "w": 58,
+        "h": 58
+      }
+    },
+    {
+      "selector": "div.header-logo_bg.b-desk.w-embed",
+      "display": "block",
+      "position": "absolute",
+      "zIndex": "0",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 41,
+        "y": 41,
+        "w": 195,
+        "h": 195
+      }
+    },
+    {
+      "selector": "div.header-nav.theme_on-color",
+      "display": "block",
+      "position": "fixed",
+      "zIndex": "1200",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 1699,
+        "y": 58,
+        "w": 163,
+        "h": 131
+      }
+    },
+    {
+      "selector": "div.header-nav_list.f-desk",
+      "display": "flex",
+      "position": "static",
+      "zIndex": "auto",
+      "flexDirection": "column",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 1699,
+        "y": 58,
+        "w": 163,
+        "h": 131
+      }
+    },
+    {
+      "selector": "a.link.w-inline-block.w--current",
+      "display": "block",
+      "position": "relative",
+      "zIndex": "auto",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 1699,
+        "y": 58,
+        "w": 163,
+        "h": 68
+      }
+    },
+    {
+      "selector": "div.link_label",
+      "display": "block",
+      "position": "relative",
+      "zIndex": "auto",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 1699,
+        "y": 58,
+        "w": 163,
+        "h": 68
+      }
+    },
+    {
+      "selector": "div.link_label_text.is-2",
+      "display": "block",
+      "position": "absolute",
+      "zIndex": "auto",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 1720,
+        "y": 58,
+        "w": 143,
+        "h": 67
+      }
+    },
+    {
+      "selector": "div.nav-item_label",
+      "display": "block",
+      "position": "relative",
+      "zIndex": "auto",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 1749,
+        "y": 155,
+        "w": 113,
+        "h": 14
+      }
+    },
+    {
+      "selector": "div.nav-item_label_text.is-2",
+      "display": "block",
+      "position": "absolute",
+      "zIndex": "auto",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 1749,
+        "y": 169,
+        "w": 113,
+        "h": 14
+      }
+    },
+    {
+      "selector": "div.nav-item_label",
+      "display": "block",
+      "position": "relative",
+      "zIndex": "auto",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 1783,
+        "y": 174,
+        "w": 79,
+        "h": 14
+      }
+    },
+    {
+      "selector": "div.nav-item_label_text.is-2",
+      "display": "block",
+      "position": "absolute",
+      "zIndex": "auto",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 1783,
+        "y": 188,
+        "w": 79,
+        "h": 14
+      }
+    },
+    {
+      "selector": "div.header-cramps.theme_on-light",
+      "display": "flex",
+      "position": "fixed",
+      "zIndex": "1200",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "19.2px / 19.2px",
+      "rect": {
+        "x": 58,
+        "y": 240,
+        "w": 163,
+        "h": 782
+      }
+    },
+    {
+      "selector": "div.nav-item_label",
+      "display": "block",
+      "position": "relative",
+      "zIndex": "auto",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 132,
+        "y": 974,
+        "w": 14,
+        "h": 48
+      }
+    },
+    {
+      "selector": "div.nav-item_label_text.is-2",
+      "display": "block",
+      "position": "absolute",
+      "zIndex": "auto",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 146,
+        "y": 974,
+        "w": 14,
+        "h": 48
+      }
+    },
+    {
+      "selector": "div.nav-item_label",
+      "display": "block",
+      "position": "relative",
+      "zIndex": "auto",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 132,
+        "y": 723,
+        "w": 14,
+        "h": 203
+      }
+    },
+    {
+      "selector": "div.nav-item_label_text.is-2",
+      "display": "block",
+      "position": "absolute",
+      "zIndex": "auto",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 146,
+        "y": 723,
+        "w": 14,
+        "h": 203
+      }
+    },
+    {
+      "selector": "div.apart-w",
+      "display": "block",
+      "position": "relative",
+      "zIndex": "auto",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 58,
+        "y": 0,
+        "w": 1805,
+        "h": 8430
+      }
+    },
+    {
+      "selector": "div.apart-s",
+      "display": "block",
+      "position": "relative",
+      "zIndex": "1",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 58,
+        "y": 0,
+        "w": 1805,
+        "h": 8430
+      }
+    },
+    {
+      "selector": "div.grid",
+      "display": "grid",
+      "position": "static",
+      "zIndex": "auto",
+      "flexDirection": "row",
+      "gridTemplateColumns": "163.203px 163.219px 163.203px 163.219px 163.203px 163.219px 163.219px 163.203px 163.219px 163.203px",
+      "gap": "0px / 19.2px",
+      "rect": {
+        "x": 58,
+        "y": 384,
+        "w": 1805,
+        "h": 7854
+      }
+    },
+    {
+      "selector": "div.apart-s_title",
+      "display": "flex",
+      "position": "static",
+      "zIndex": "auto",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 240,
+        "y": 384,
+        "w": 1622,
+        "h": 200
+      }
+    },
+    {
+      "selector": "div.apart-s_cms_filter",
+      "display": "flex",
+      "position": "relative",
+      "zIndex": "1",
+      "flexDirection": "column",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 240,
+        "y": 622,
+        "w": 1622,
+        "h": 96
+      }
+    },
+    {
+      "selector": "div.apart-s_cms_filter_c",
+      "display": "block",
+      "position": "relative",
+      "zIndex": "1",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 240,
+        "y": 660,
+        "w": 1622,
+        "h": 19
+      }
+    },
+    {
+      "selector": "div.grid._9-columns",
+      "display": "grid",
+      "position": "static",
+      "zIndex": "auto",
+      "flexDirection": "row",
+      "gridTemplateColumns": "163.203px 163.219px 163.203px 163.219px 163.203px 163.219px 163.203px 163.219px 163.219px",
+      "gap": "0px / 19.2px",
+      "rect": {
+        "x": 240,
+        "y": 660,
+        "w": 1622,
+        "h": 19
+      }
+    },
+    {
+      "selector": "div.apart-s_cms_filter_item",
+      "display": "flex",
+      "position": "static",
+      "zIndex": "auto",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 240,
+        "y": 660,
+        "w": 528,
+        "h": 19
+      }
+    },
+    {
+      "selector": "div.filter_select",
+      "display": "flex",
+      "position": "relative",
+      "zIndex": "auto",
+      "flexDirection": "column",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 278,
+        "y": 660,
+        "w": 150,
+        "h": 19
+      }
+    },
+    {
+      "selector": "div.filter_select_btn",
+      "display": "flex",
+      "position": "static",
+      "zIndex": "auto",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "9.6px / 9.6px",
+      "rect": {
+        "x": 278,
+        "y": 660,
+        "w": 150,
+        "h": 19
+      }
+    },
+    {
+      "selector": "div.filter_select_btn_label",
+      "display": "flex",
+      "position": "static",
+      "zIndex": "auto",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "4.8px / 4.8px",
+      "rect": {
+        "x": 377,
+        "y": 660,
+        "w": 51,
+        "h": 19
+      }
+    },
+    {
+      "selector": "div.nav-item_label",
+      "display": "block",
+      "position": "relative",
+      "zIndex": "auto",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 377,
+        "y": 662,
+        "w": 32,
+        "h": 14
+      }
+    },
+    {
+      "selector": "div.nav-item_label_text.is-2",
+      "display": "block",
+      "position": "absolute",
+      "zIndex": "auto",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 377,
+        "y": 677,
+        "w": 32,
+        "h": 14
+      }
+    },
+    {
+      "selector": "div.ico.w-embed",
+      "display": "block",
+      "position": "relative",
+      "zIndex": "auto",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 414,
+        "y": 660,
+        "w": 14,
+        "h": 19
+      }
+    },
+    {
+      "selector": "div.filter_select_drop-down",
+      "display": "block",
+      "position": "absolute",
+      "zIndex": "50",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 235,
+        "y": 730,
+        "w": 317,
+        "h": 240
+      }
+    },
+    {
+      "selector": "div.filter_select_drop-down_list",
+      "display": "flex",
+      "position": "static",
+      "zIndex": "auto",
+      "flexDirection": "column",
+      "gridTemplateColumns": "none",
+      "gap": "2.4px / 2.4px",
+      "rect": {
+        "x": 246,
+        "y": 740,
+        "w": 296,
+        "h": 219
+      }
+    },
+    {
+      "selector": "div.filter_select_drop-down_list.w-dyn-items",
+      "display": "flex",
+      "position": "static",
+      "zIndex": "auto",
+      "flexDirection": "column",
+      "gridTemplateColumns": "none",
+      "gap": "2.4px / 2.4px",
+      "rect": {
+        "x": 246,
+        "y": 796,
+        "w": 296,
+        "h": 163
+      }
+    },
+    {
+      "selector": "div.apart-s_cms_filter_item",
+      "display": "flex",
+      "position": "static",
+      "zIndex": "auto",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 787,
+        "y": 660,
+        "w": 528,
+        "h": 19
+      }
+    },
+    {
+      "selector": "div.filter_select",
+      "display": "flex",
+      "position": "relative",
+      "zIndex": "auto",
+      "flexDirection": "column",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 826,
+        "y": 660,
+        "w": 154,
+        "h": 19
+      }
+    },
+    {
+      "selector": "div.filter_select_btn",
+      "display": "flex",
+      "position": "static",
+      "zIndex": "auto",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "9.6px / 9.6px",
+      "rect": {
+        "x": 826,
+        "y": 660,
+        "w": 154,
+        "h": 19
+      }
+    },
+    {
+      "selector": "div.filter_select_btn_label",
+      "display": "flex",
+      "position": "static",
+      "zIndex": "auto",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "4.8px / 4.8px",
+      "rect": {
+        "x": 928,
+        "y": 660,
+        "w": 51,
+        "h": 19
+      }
+    },
+    {
+      "selector": "div.nav-item_label",
+      "display": "block",
+      "position": "relative",
+      "zIndex": "auto",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 928,
+        "y": 662,
+        "w": 32,
+        "h": 14
+      }
+    },
+    {
+      "selector": "div.nav-item_label_text.is-2",
+      "display": "block",
+      "position": "absolute",
+      "zIndex": "auto",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 928,
+        "y": 677,
+        "w": 32,
+        "h": 14
+      }
+    },
+    {
+      "selector": "div.ico.w-embed",
+      "display": "block",
+      "position": "relative",
+      "zIndex": "auto",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 965,
+        "y": 660,
+        "w": 14,
+        "h": 19
+      }
+    },
+    {
+      "selector": "div.filter_select_drop-down",
+      "display": "block",
+      "position": "absolute",
+      "zIndex": "50",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 782,
+        "y": 732,
+        "w": 317,
+        "h": 185
+      }
+    },
+    {
+      "selector": "div.filter_select_drop-down_list",
+      "display": "flex",
+      "position": "static",
+      "zIndex": "auto",
+      "flexDirection": "column",
+      "gridTemplateColumns": "none",
+      "gap": "2.4px / 2.4px",
+      "rect": {
+        "x": 793,
+        "y": 743,
+        "w": 296,
+        "h": 163
+      }
+    },
+    {
+      "selector": "div.filter_select_drop-down_list.w-dyn-items",
+      "display": "flex",
+      "position": "static",
+      "zIndex": "auto",
+      "flexDirection": "column",
+      "gridTemplateColumns": "none",
+      "gap": "2.4px / 2.4px",
+      "rect": {
+        "x": 793,
+        "y": 798,
+        "w": 296,
+        "h": 108
+      }
+    },
+    {
+      "selector": "div.apart-s_cms_filter_item.is-last",
+      "display": "flex",
+      "position": "static",
+      "zIndex": "auto",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 1334,
+        "y": 660,
+        "w": 528,
+        "h": 19
+      }
+    },
+    {
+      "selector": "div.filter_select",
+      "display": "flex",
+      "position": "relative",
+      "zIndex": "auto",
+      "flexDirection": "column",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 1373,
+        "y": 660,
+        "w": 189,
+        "h": 19
+      }
+    },
+    {
+      "selector": "div.filter_select_btn",
+      "display": "flex",
+      "position": "static",
+      "zIndex": "auto",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "9.6px / 9.6px",
+      "rect": {
+        "x": 1373,
+        "y": 660,
+        "w": 189,
+        "h": 19
+      }
+    },
+    {
+      "selector": "div.filter_select_btn_label",
+      "display": "flex",
+      "position": "static",
+      "zIndex": "auto",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "4.8px / 4.8px",
+      "rect": {
+        "x": 1455,
+        "y": 660,
+        "w": 106,
+        "h": 19
+      }
+    },
+    {
+      "selector": "div.nav-item_label",
+      "display": "block",
+      "position": "relative",
+      "zIndex": "auto",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 1455,
+        "y": 662,
+        "w": 87,
+        "h": 14
+      }
+    },
+    {
+      "selector": "div.nav-item_label_text.is-2",
+      "display": "block",
+      "position": "absolute",
+      "zIndex": "auto",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 1455,
+        "y": 677,
+        "w": 87,
+        "h": 14
+      }
+    },
+    {
+      "selector": "div.ico.w-embed",
+      "display": "block",
+      "position": "relative",
+      "zIndex": "auto",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 1547,
+        "y": 660,
+        "w": 14,
+        "h": 19
+      }
+    },
+    {
+      "selector": "div.filter_select_drop-down",
+      "display": "block",
+      "position": "absolute",
+      "zIndex": "50",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 1330,
+        "y": 732,
+        "w": 317,
+        "h": 185
+      }
+    },
+    {
+      "selector": "div.filter_select_drop-down_list",
+      "display": "flex",
+      "position": "static",
+      "zIndex": "auto",
+      "flexDirection": "column",
+      "gridTemplateColumns": "none",
+      "gap": "2.4px / 2.4px",
+      "rect": {
+        "x": 1340,
+        "y": 743,
+        "w": 296,
+        "h": 163
+      }
+    },
+    {
+      "selector": "div.nav-item_label",
+      "display": "block",
+      "position": "relative",
+      "zIndex": "auto",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 1770,
+        "y": 662,
+        "w": 54,
+        "h": 14
+      }
+    },
+    {
+      "selector": "div.nav-item_label_text.is-2",
+      "display": "block",
+      "position": "absolute",
+      "zIndex": "auto",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 1770,
+        "y": 677,
+        "w": 54,
+        "h": 14
+      }
+    },
+    {
+      "selector": "div.apart-s_cms_decor",
+      "display": "block",
+      "position": "absolute",
+      "zIndex": "0",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 240,
+        "y": 622,
+        "w": 1622,
+        "h": 96
+      }
+    },
+    {
+      "selector": "div.decor",
+      "display": "block",
+      "position": "absolute",
+      "zIndex": "auto",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 240,
+        "y": 622,
+        "w": 1622,
+        "h": 96
+      }
+    },
+    {
+      "selector": "div.frame_l-tb.w-variant-db77920b-274b-9558-1ced-34e87f5b7d94.w-embed",
+      "display": "block",
+      "position": "absolute",
+      "zIndex": "1",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 230,
+        "y": 641,
+        "w": 19,
+        "h": 58
+      }
+    },
+    {
+      "selector": "div.frame_lt.w-variant-db77920b-274b-9558-1ced-34e87f5b7d94.w-embed",
+      "display": "block",
+      "position": "absolute",
+      "zIndex": "1",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 240,
+        "y": 622,
+        "w": 19,
+        "h": 19
+      }
+    },
+    {
+      "selector": "div.frame_t-lr.w-variant-db77920b-274b-9558-1ced-34e87f5b7d94.w-embed",
+      "display": "block",
+      "position": "absolute",
+      "zIndex": "1",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 259,
+        "y": 612,
+        "w": 1584,
+        "h": 19
+      }
+    },
+    {
+      "selector": "div.frame_rt.w-variant-db77920b-274b-9558-1ced-34e87f5b7d94.w-embed",
+      "display": "block",
+      "position": "absolute",
+      "zIndex": "1",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 1843,
+        "y": 622,
+        "w": 19,
+        "h": 19
+      }
+    },
+    {
+      "selector": "div.frame_r-tb.w-variant-db77920b-274b-9558-1ced-34e87f5b7d94.w-embed",
+      "display": "block",
+      "position": "absolute",
+      "zIndex": "1",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 1853,
+        "y": 641,
+        "w": 19,
+        "h": 58
+      }
+    },
+    {
+      "selector": "div.frame_rb.w-variant-db77920b-274b-9558-1ced-34e87f5b7d94.w-embed",
+      "display": "block",
+      "position": "absolute",
+      "zIndex": "1",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 1843,
+        "y": 698,
+        "w": 19,
+        "h": 19
+      }
+    },
+    {
+      "selector": "div.frame_b-lr.w-variant-db77920b-274b-9558-1ced-34e87f5b7d94.w-embed",
+      "display": "block",
+      "position": "absolute",
+      "zIndex": "1",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 259,
+        "y": 708,
+        "w": 1584,
+        "h": 19
+      }
+    },
+    {
+      "selector": "div.frame_lb.w-variant-db77920b-274b-9558-1ced-34e87f5b7d94.w-embed",
+      "display": "block",
+      "position": "absolute",
+      "zIndex": "1",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 240,
+        "y": 698,
+        "w": 19,
+        "h": 19
+      }
+    },
+    {
+      "selector": "div.apart-cms.w-dyn-list",
+      "display": "block",
+      "position": "relative",
+      "zIndex": "0",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 240,
+        "y": 737,
+        "w": 1622,
+        "h": 7500
+      }
+    },
+    {
+      "selector": "div.apart-cms_list.w-dyn-items",
+      "display": "grid",
+      "position": "static",
+      "zIndex": "auto",
+      "flexDirection": "row",
+      "gridTemplateColumns": "528px 528.016px 528.016px",
+      "gap": "19.2px / 19.2px",
+      "rect": {
+        "x": 240,
+        "y": 836,
+        "w": 1622,
+        "h": 7500
+      }
+    },
+    {
+      "selector": "div.benefit-card.theme_on-color",
+      "display": "flex",
+      "position": "relative",
+      "zIndex": "auto",
+      "flexDirection": "column",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 1334,
+        "y": 1588,
+        "w": 528,
+        "h": 733
+      }
+    },
+    {
+      "selector": "div.benefit-card_info",
+      "display": "block",
+      "position": "relative",
+      "zIndex": "1",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 1373,
+        "y": 2155,
+        "w": 451,
+        "h": 127
+      }
+    },
+    {
+      "selector": "div.benefit-card_bg",
+      "display": "block",
+      "position": "absolute",
+      "zIndex": "0",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 1334,
+        "y": 1588,
+        "w": 528,
+        "h": 733
+      }
+    },
+    {
+      "selector": "div.img-w",
+      "display": "flex",
+      "position": "static",
+      "zIndex": "auto",
+      "flexDirection": "column",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 1334,
+        "y": 1588,
+        "w": 528,
+        "h": 733
+      }
+    },
+    {
+      "selector": "div.img-over-grad",
+      "display": "block",
+      "position": "absolute",
+      "zIndex": "1",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 1334,
+        "y": 1588,
+        "w": 528,
+        "h": 733
+      }
+    },
+    {
+      "selector": "div.img-over-grad",
+      "display": "block",
+      "position": "absolute",
+      "zIndex": "1",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 1334,
+        "y": 1588,
+        "w": 528,
+        "h": 733
+      }
+    },
+    {
+      "selector": "div.benefit-card.theme_on-color",
+      "display": "flex",
+      "position": "relative",
+      "zIndex": "auto",
+      "flexDirection": "column",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 240,
+        "y": 3091,
+        "w": 528,
+        "h": 733
+      }
+    },
+    {
+      "selector": "div.benefit-card_info",
+      "display": "block",
+      "position": "relative",
+      "zIndex": "1",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 278,
+        "y": 3659,
+        "w": 451,
+        "h": 127
+      }
+    },
+    {
+      "selector": "div.benefit-card_bg",
+      "display": "block",
+      "position": "absolute",
+      "zIndex": "0",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 240,
+        "y": 3091,
+        "w": 528,
+        "h": 733
+      }
+    },
+    {
+      "selector": "div.img-w",
+      "display": "flex",
+      "position": "static",
+      "zIndex": "auto",
+      "flexDirection": "column",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 240,
+        "y": 3091,
+        "w": 528,
+        "h": 733
+      }
+    },
+    {
+      "selector": "div.img-over-grad",
+      "display": "block",
+      "position": "absolute",
+      "zIndex": "1",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 240,
+        "y": 3091,
+        "w": 528,
+        "h": 733
+      }
+    },
+    {
+      "selector": "div.img-over-grad",
+      "display": "block",
+      "position": "absolute",
+      "zIndex": "1",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 240,
+        "y": 3091,
+        "w": 528,
+        "h": 733
+      }
+    },
+    {
+      "selector": "div.benefit-card.theme_on-color",
+      "display": "flex",
+      "position": "relative",
+      "zIndex": "auto",
+      "flexDirection": "column",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 1334,
+        "y": 4595,
+        "w": 528,
+        "h": 733
+      }
+    },
+    {
+      "selector": "div.benefit-card_info",
+      "display": "block",
+      "position": "relative",
+      "zIndex": "1",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 1373,
+        "y": 5163,
+        "w": 451,
+        "h": 127
+      }
+    },
+    {
+      "selector": "div.benefit-card_bg",
+      "display": "block",
+      "position": "absolute",
+      "zIndex": "0",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 1334,
+        "y": 4595,
+        "w": 528,
+        "h": 733
+      }
+    },
+    {
+      "selector": "div.img-w",
+      "display": "flex",
+      "position": "static",
+      "zIndex": "auto",
+      "flexDirection": "column",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 1334,
+        "y": 4595,
+        "w": 528,
+        "h": 733
+      }
+    },
+    {
+      "selector": "div.img-over-grad",
+      "display": "block",
+      "position": "absolute",
+      "zIndex": "1",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 1334,
+        "y": 4595,
+        "w": 528,
+        "h": 733
+      }
+    },
+    {
+      "selector": "div.img-over-grad",
+      "display": "block",
+      "position": "absolute",
+      "zIndex": "1",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 1334,
+        "y": 4595,
+        "w": 528,
+        "h": 733
+      }
+    },
+    {
+      "selector": "a.apart-card.w-inline-block",
+      "display": "block",
+      "position": "relative",
+      "zIndex": "0",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 240,
+        "y": 836,
+        "w": 528,
+        "h": 733
+      }
+    },
+    {
+      "selector": "div.apart-card_c",
+      "display": "block",
+      "position": "relative",
+      "zIndex": "3",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 278,
+        "y": 893,
+        "w": 451,
+        "h": 643
+      }
+    },
+    {
+      "selector": "div.apart-card_img",
+      "display": "block",
+      "position": "relative",
+      "zIndex": "auto",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 278,
+        "y": 946,
+        "w": 451,
+        "h": 451
+      }
+    },
+    {
+      "selector": "div.apart-card_img_prim",
+      "display": "block",
+      "position": "relative",
+      "zIndex": "0",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 278,
+        "y": 946,
+        "w": 451,
+        "h": 451
+      }
+    },
+    {
+      "selector": "div.apart-card_data-list",
+      "display": "flex",
+      "position": "static",
+      "zIndex": "auto",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "14.4px / 14.4px",
+      "rect": {
+        "x": 278,
+        "y": 1416,
+        "w": 451,
+        "h": 14
+      }
+    },
+    {
+      "selector": "div.apart-card_info",
+      "display": "flex",
+      "position": "static",
+      "zIndex": "auto",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "9.6px / 9.6px",
+      "rect": {
+        "x": 278,
+        "y": 1450,
+        "w": 451,
+        "h": 48
+      }
+    },
+    {
+      "selector": "div.apart-card_decor",
+      "display": "block",
+      "position": "absolute",
+      "zIndex": "1",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 240,
+        "y": 836,
+        "w": 528,
+        "h": 733
+      }
+    },
+    {
+      "selector": "div.decor",
+      "display": "block",
+      "position": "absolute",
+      "zIndex": "auto",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 240,
+        "y": 836,
+        "w": 528,
+        "h": 733
+      }
+    },
+    {
+      "selector": "div.frame_l-tb.w-variant-db77920b-274b-9558-1ced-34e87f5b7d94.w-embed",
+      "display": "block",
+      "position": "absolute",
+      "zIndex": "1",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 230,
+        "y": 855,
+        "w": 19,
+        "h": 694
+      }
+    },
+    {
+      "selector": "div.frame_lt.w-variant-db77920b-274b-9558-1ced-34e87f5b7d94.w-embed",
+      "display": "block",
+      "position": "absolute",
+      "zIndex": "1",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 240,
+        "y": 836,
+        "w": 19,
+        "h": 19
+      }
+    },
+    {
+      "selector": "div.frame_t-lr.w-variant-db77920b-274b-9558-1ced-34e87f5b7d94.w-embed",
+      "display": "block",
+      "position": "absolute",
+      "zIndex": "1",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 259,
+        "y": 826,
+        "w": 490,
+        "h": 19
+      }
+    },
+    {
+      "selector": "div.frame_rt.w-variant-db77920b-274b-9558-1ced-34e87f5b7d94.w-embed",
+      "display": "block",
+      "position": "absolute",
+      "zIndex": "1",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 749,
+        "y": 836,
+        "w": 19,
+        "h": 19
+      }
+    },
+    {
+      "selector": "div.frame_r-tb.w-variant-db77920b-274b-9558-1ced-34e87f5b7d94.w-embed",
+      "display": "block",
+      "position": "absolute",
+      "zIndex": "1",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 758,
+        "y": 855,
+        "w": 19,
+        "h": 694
+      }
+    },
+    {
+      "selector": "div.frame_rb.w-variant-db77920b-274b-9558-1ced-34e87f5b7d94.w-embed",
+      "display": "block",
+      "position": "absolute",
+      "zIndex": "1",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 749,
+        "y": 1549,
+        "w": 19,
+        "h": 19
+      }
+    },
+    {
+      "selector": "div.frame_b-lr.w-variant-db77920b-274b-9558-1ced-34e87f5b7d94.w-embed",
+      "display": "block",
+      "position": "absolute",
+      "zIndex": "1",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 259,
+        "y": 1559,
+        "w": 490,
+        "h": 19
+      }
+    },
+    {
+      "selector": "div.frame_lb.w-variant-db77920b-274b-9558-1ced-34e87f5b7d94.w-embed",
+      "display": "block",
+      "position": "absolute",
+      "zIndex": "1",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 240,
+        "y": 1549,
+        "w": 19,
+        "h": 19
+      }
+    },
+    {
+      "selector": "div.frame_fill_tb.w-variant-db77920b-274b-9558-1ced-34e87f5b7d94.w-embed",
+      "display": "block",
+      "position": "absolute",
+      "zIndex": "0",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 259,
+        "y": 836,
+        "w": 490,
+        "h": 733
+      }
+    },
+    {
+      "selector": "div.frame_fill_lr.w-variant-db77920b-274b-9558-1ced-34e87f5b7d94.w-embed",
+      "display": "block",
+      "position": "absolute",
+      "zIndex": "0",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 240,
+        "y": 855,
+        "w": 528,
+        "h": 694
+      }
+    },
+    {
+      "selector": "div.frame_fill-c.w-variant-db77920b-274b-9558-1ced-34e87f5b7d94.lt.w-embed",
+      "display": "block",
+      "position": "absolute",
+      "zIndex": "0",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 240,
+        "y": 836,
+        "w": 38,
+        "h": 38
+      }
+    },
+    {
+      "selector": "div.frame_fill-c.w-variant-db77920b-274b-9558-1ced-34e87f5b7d94.rt.w-embed",
+      "display": "block",
+      "position": "absolute",
+      "zIndex": "0",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 730,
+        "y": 836,
+        "w": 38,
+        "h": 38
+      }
+    },
+    {
+      "selector": "div.frame_fill-c.w-variant-db77920b-274b-9558-1ced-34e87f5b7d94.rb.w-embed",
+      "display": "block",
+      "position": "absolute",
+      "zIndex": "0",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 730,
+        "y": 1530,
+        "w": 38,
+        "h": 38
+      }
+    },
+    {
+      "selector": "div.frame_fill-c.w-variant-db77920b-274b-9558-1ced-34e87f5b7d94.lb.w-embed",
+      "display": "block",
+      "position": "absolute",
+      "zIndex": "0",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 240,
+        "y": 1530,
+        "w": 38,
+        "h": 38
+      }
+    },
+    {
+      "selector": "div.apart-card_shadow",
+      "display": "block",
+      "position": "absolute",
+      "zIndex": "0",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 240,
+        "y": 836,
+        "w": 528,
+        "h": 733
+      }
+    },
+    {
+      "selector": "a.apart-card.w-inline-block",
+      "display": "block",
+      "position": "relative",
+      "zIndex": "0",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 787,
+        "y": 836,
+        "w": 528,
+        "h": 733
+      }
+    },
+    {
+      "selector": "div.apart-card_c",
+      "display": "block",
+      "position": "relative",
+      "zIndex": "3",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 826,
+        "y": 893,
+        "w": 451,
+        "h": 643
+      }
+    },
+    {
+      "selector": "div.apart-card_img",
+      "display": "block",
+      "position": "relative",
+      "zIndex": "auto",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 826,
+        "y": 946,
+        "w": 451,
+        "h": 451
+      }
+    },
+    {
+      "selector": "div.apart-card_img_prim",
+      "display": "block",
+      "position": "relative",
+      "zIndex": "0",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 826,
+        "y": 946,
+        "w": 451,
+        "h": 451
+      }
+    },
+    {
+      "selector": "div.apart-card_data-list",
+      "display": "flex",
+      "position": "static",
+      "zIndex": "auto",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "14.4px / 14.4px",
+      "rect": {
+        "x": 826,
+        "y": 1416,
+        "w": 451,
+        "h": 14
+      }
+    },
+    {
+      "selector": "div.apart-card_info",
+      "display": "flex",
+      "position": "static",
+      "zIndex": "auto",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "9.6px / 9.6px",
+      "rect": {
+        "x": 826,
+        "y": 1450,
+        "w": 451,
+        "h": 48
+      }
+    },
+    {
+      "selector": "div.apart-card_decor",
+      "display": "block",
+      "position": "absolute",
+      "zIndex": "1",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 787,
+        "y": 836,
+        "w": 528,
+        "h": 733
+      }
+    },
+    {
+      "selector": "div.decor",
+      "display": "block",
+      "position": "absolute",
+      "zIndex": "auto",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 787,
+        "y": 836,
+        "w": 528,
+        "h": 733
+      }
+    },
+    {
+      "selector": "div.frame_l-tb.w-variant-db77920b-274b-9558-1ced-34e87f5b7d94.w-embed",
+      "display": "block",
+      "position": "absolute",
+      "zIndex": "1",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 778,
+        "y": 855,
+        "w": 19,
+        "h": 694
+      }
+    },
+    {
+      "selector": "div.frame_lt.w-variant-db77920b-274b-9558-1ced-34e87f5b7d94.w-embed",
+      "display": "block",
+      "position": "absolute",
+      "zIndex": "1",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 787,
+        "y": 836,
+        "w": 19,
+        "h": 19
+      }
+    },
+    {
+      "selector": "div.frame_t-lr.w-variant-db77920b-274b-9558-1ced-34e87f5b7d94.w-embed",
+      "display": "block",
+      "position": "absolute",
+      "zIndex": "1",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 806,
+        "y": 826,
+        "w": 490,
+        "h": 19
+      }
+    },
+    {
+      "selector": "div.frame_rt.w-variant-db77920b-274b-9558-1ced-34e87f5b7d94.w-embed",
+      "display": "block",
+      "position": "absolute",
+      "zIndex": "1",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 1296,
+        "y": 836,
+        "w": 19,
+        "h": 19
+      }
+    },
+    {
+      "selector": "div.frame_r-tb.w-variant-db77920b-274b-9558-1ced-34e87f5b7d94.w-embed",
+      "display": "block",
+      "position": "absolute",
+      "zIndex": "1",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 1306,
+        "y": 855,
+        "w": 19,
+        "h": 694
+      }
+    },
+    {
+      "selector": "div.frame_rb.w-variant-db77920b-274b-9558-1ced-34e87f5b7d94.w-embed",
+      "display": "block",
+      "position": "absolute",
+      "zIndex": "1",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 1296,
+        "y": 1549,
+        "w": 19,
+        "h": 19
+      }
+    },
+    {
+      "selector": "div.frame_b-lr.w-variant-db77920b-274b-9558-1ced-34e87f5b7d94.w-embed",
+      "display": "block",
+      "position": "absolute",
+      "zIndex": "1",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 806,
+        "y": 1559,
+        "w": 490,
+        "h": 19
+      }
+    },
+    {
+      "selector": "div.frame_lb.w-variant-db77920b-274b-9558-1ced-34e87f5b7d94.w-embed",
+      "display": "block",
+      "position": "absolute",
+      "zIndex": "1",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 787,
+        "y": 1549,
+        "w": 19,
+        "h": 19
+      }
+    },
+    {
+      "selector": "div.frame_fill_tb.w-variant-db77920b-274b-9558-1ced-34e87f5b7d94.w-embed",
+      "display": "block",
+      "position": "absolute",
+      "zIndex": "0",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 806,
+        "y": 836,
+        "w": 490,
+        "h": 733
+      }
+    },
+    {
+      "selector": "div.frame_fill_lr.w-variant-db77920b-274b-9558-1ced-34e87f5b7d94.w-embed",
+      "display": "block",
+      "position": "absolute",
+      "zIndex": "0",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 787,
+        "y": 855,
+        "w": 528,
+        "h": 694
+      }
+    },
+    {
+      "selector": "div.frame_fill-c.w-variant-db77920b-274b-9558-1ced-34e87f5b7d94.lt.w-embed",
+      "display": "block",
+      "position": "absolute",
+      "zIndex": "0",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 787,
+        "y": 836,
+        "w": 38,
+        "h": 38
+      }
+    },
+    {
+      "selector": "div.frame_fill-c.w-variant-db77920b-274b-9558-1ced-34e87f5b7d94.rt.w-embed",
+      "display": "block",
+      "position": "absolute",
+      "zIndex": "0",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 1277,
+        "y": 836,
+        "w": 38,
+        "h": 38
+      }
+    },
+    {
+      "selector": "div.frame_fill-c.w-variant-db77920b-274b-9558-1ced-34e87f5b7d94.rb.w-embed",
+      "display": "block",
+      "position": "absolute",
+      "zIndex": "0",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 1277,
+        "y": 1530,
+        "w": 38,
+        "h": 38
+      }
+    },
+    {
+      "selector": "div.frame_fill-c.w-variant-db77920b-274b-9558-1ced-34e87f5b7d94.lb.w-embed",
+      "display": "block",
+      "position": "absolute",
+      "zIndex": "0",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 787,
+        "y": 1530,
+        "w": 38,
+        "h": 38
+      }
+    },
+    {
+      "selector": "div.apart-card_shadow",
+      "display": "block",
+      "position": "absolute",
+      "zIndex": "0",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 787,
+        "y": 836,
+        "w": 528,
+        "h": 733
+      }
+    },
+    {
+      "selector": "a.apart-card.w-inline-block",
+      "display": "block",
+      "position": "relative",
+      "zIndex": "0",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 1334,
+        "y": 836,
+        "w": 528,
+        "h": 733
+      }
+    },
+    {
+      "selector": "div.apart-card_c",
+      "display": "block",
+      "position": "relative",
+      "zIndex": "3",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 1373,
+        "y": 893,
+        "w": 451,
+        "h": 643
+      }
+    },
+    {
+      "selector": "div.apart-card_img",
+      "display": "block",
+      "position": "relative",
+      "zIndex": "auto",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 1373,
+        "y": 946,
+        "w": 451,
+        "h": 451
+      }
+    },
+    {
+      "selector": "div.apart-card_img_prim",
+      "display": "block",
+      "position": "relative",
+      "zIndex": "0",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 1373,
+        "y": 946,
+        "w": 451,
+        "h": 451
+      }
+    },
+    {
+      "selector": "div.apart-card_data-list",
+      "display": "flex",
+      "position": "static",
+      "zIndex": "auto",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "14.4px / 14.4px",
+      "rect": {
+        "x": 1373,
+        "y": 1416,
+        "w": 451,
+        "h": 14
+      }
+    },
+    {
+      "selector": "div.apart-card_info",
+      "display": "flex",
+      "position": "static",
+      "zIndex": "auto",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "9.6px / 9.6px",
+      "rect": {
+        "x": 1373,
+        "y": 1450,
+        "w": 451,
+        "h": 48
+      }
+    },
+    {
+      "selector": "div.apart-card_decor",
+      "display": "block",
+      "position": "absolute",
+      "zIndex": "1",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 1334,
+        "y": 836,
+        "w": 528,
+        "h": 733
+      }
+    },
+    {
+      "selector": "div.decor",
+      "display": "block",
+      "position": "absolute",
+      "zIndex": "auto",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 1334,
+        "y": 836,
+        "w": 528,
+        "h": 733
+      }
+    },
+    {
+      "selector": "div.frame_l-tb.w-variant-db77920b-274b-9558-1ced-34e87f5b7d94.w-embed",
+      "display": "block",
+      "position": "absolute",
+      "zIndex": "1",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 1325,
+        "y": 855,
+        "w": 19,
+        "h": 694
+      }
+    },
+    {
+      "selector": "div.frame_lt.w-variant-db77920b-274b-9558-1ced-34e87f5b7d94.w-embed",
+      "display": "block",
+      "position": "absolute",
+      "zIndex": "1",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 1334,
+        "y": 836,
+        "w": 19,
+        "h": 19
+      }
+    },
+    {
+      "selector": "div.frame_t-lr.w-variant-db77920b-274b-9558-1ced-34e87f5b7d94.w-embed",
+      "display": "block",
+      "position": "absolute",
+      "zIndex": "1",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 1354,
+        "y": 826,
+        "w": 490,
+        "h": 19
+      }
+    },
+    {
+      "selector": "div.frame_rt.w-variant-db77920b-274b-9558-1ced-34e87f5b7d94.w-embed",
+      "display": "block",
+      "position": "absolute",
+      "zIndex": "1",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 1843,
+        "y": 836,
+        "w": 19,
+        "h": 19
+      }
+    },
+    {
+      "selector": "div.frame_r-tb.w-variant-db77920b-274b-9558-1ced-34e87f5b7d94.w-embed",
+      "display": "block",
+      "position": "absolute",
+      "zIndex": "1",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 1853,
+        "y": 855,
+        "w": 19,
+        "h": 694
+      }
+    },
+    {
+      "selector": "div.frame_rb.w-variant-db77920b-274b-9558-1ced-34e87f5b7d94.w-embed",
+      "display": "block",
+      "position": "absolute",
+      "zIndex": "1",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 1843,
+        "y": 1549,
+        "w": 19,
+        "h": 19
+      }
+    },
+    {
+      "selector": "div.frame_b-lr.w-variant-db77920b-274b-9558-1ced-34e87f5b7d94.w-embed",
+      "display": "block",
+      "position": "absolute",
+      "zIndex": "1",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 1354,
+        "y": 1559,
+        "w": 490,
+        "h": 19
+      }
+    },
+    {
+      "selector": "div.frame_lb.w-variant-db77920b-274b-9558-1ced-34e87f5b7d94.w-embed",
+      "display": "block",
+      "position": "absolute",
+      "zIndex": "1",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 1334,
+        "y": 1549,
+        "w": 19,
+        "h": 19
+      }
+    },
+    {
+      "selector": "div.frame_fill_tb.w-variant-db77920b-274b-9558-1ced-34e87f5b7d94.w-embed",
+      "display": "block",
+      "position": "absolute",
+      "zIndex": "0",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 1354,
+        "y": 836,
+        "w": 490,
+        "h": 733
+      }
+    },
+    {
+      "selector": "div.frame_fill_lr.w-variant-db77920b-274b-9558-1ced-34e87f5b7d94.w-embed",
+      "display": "block",
+      "position": "absolute",
+      "zIndex": "0",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 1334,
+        "y": 855,
+        "w": 528,
+        "h": 694
+      }
+    },
+    {
+      "selector": "div.frame_fill-c.w-variant-db77920b-274b-9558-1ced-34e87f5b7d94.lt.w-embed",
+      "display": "block",
+      "position": "absolute",
+      "zIndex": "0",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 1334,
+        "y": 836,
+        "w": 38,
+        "h": 38
+      }
+    },
+    {
+      "selector": "div.frame_fill-c.w-variant-db77920b-274b-9558-1ced-34e87f5b7d94.rt.w-embed",
+      "display": "block",
+      "position": "absolute",
+      "zIndex": "0",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 1824,
+        "y": 836,
+        "w": 38,
+        "h": 38
+      }
+    },
+    {
+      "selector": "div.frame_fill-c.w-variant-db77920b-274b-9558-1ced-34e87f5b7d94.rb.w-embed",
+      "display": "block",
+      "position": "absolute",
+      "zIndex": "0",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 1824,
+        "y": 1530,
+        "w": 38,
+        "h": 38
+      }
+    },
+    {
+      "selector": "div.frame_fill-c.w-variant-db77920b-274b-9558-1ced-34e87f5b7d94.lb.w-embed",
+      "display": "block",
+      "position": "absolute",
+      "zIndex": "0",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 1334,
+        "y": 1530,
+        "w": 38,
+        "h": 38
+      }
+    },
+    {
+      "selector": "div.apart-card_shadow",
+      "display": "block",
+      "position": "absolute",
+      "zIndex": "0",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 1334,
+        "y": 836,
+        "w": 528,
+        "h": 733
+      }
+    },
+    {
+      "selector": "a.apart-card.w-inline-block",
+      "display": "block",
+      "position": "relative",
+      "zIndex": "0",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 240,
+        "y": 1588,
+        "w": 528,
+        "h": 733
+      }
+    },
+    {
+      "selector": "div.apart-card_c",
+      "display": "block",
+      "position": "relative",
+      "zIndex": "3",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 278,
+        "y": 1645,
+        "w": 451,
+        "h": 643
+      }
+    },
+    {
+      "selector": "div.apart-card_img",
+      "display": "block",
+      "position": "relative",
+      "zIndex": "auto",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 278,
+        "y": 1698,
+        "w": 451,
+        "h": 451
+      }
+    },
+    {
+      "selector": "div.apart-card_img_prim",
+      "display": "block",
+      "position": "relative",
+      "zIndex": "0",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 278,
+        "y": 1698,
+        "w": 451,
+        "h": 451
+      }
+    },
+    {
+      "selector": "div.apart-card_data-list",
+      "display": "flex",
+      "position": "static",
+      "zIndex": "auto",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "14.4px / 14.4px",
+      "rect": {
+        "x": 278,
+        "y": 2168,
+        "w": 451,
+        "h": 14
+      }
+    },
+    {
+      "selector": "div.apart-card_info",
+      "display": "flex",
+      "position": "static",
+      "zIndex": "auto",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "9.6px / 9.6px",
+      "rect": {
+        "x": 278,
+        "y": 2202,
+        "w": 451,
+        "h": 48
+      }
+    },
+    {
+      "selector": "div.apart-card_decor",
+      "display": "block",
+      "position": "absolute",
+      "zIndex": "1",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 240,
+        "y": 1588,
+        "w": 528,
+        "h": 733
+      }
+    },
+    {
+      "selector": "div.decor",
+      "display": "block",
+      "position": "absolute",
+      "zIndex": "auto",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 240,
+        "y": 1588,
+        "w": 528,
+        "h": 733
+      }
+    },
+    {
+      "selector": "div.frame_l-tb.w-variant-db77920b-274b-9558-1ced-34e87f5b7d94.w-embed",
+      "display": "block",
+      "position": "absolute",
+      "zIndex": "1",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 230,
+        "y": 1607,
+        "w": 19,
+        "h": 694
+      }
+    },
+    {
+      "selector": "div.frame_lt.w-variant-db77920b-274b-9558-1ced-34e87f5b7d94.w-embed",
+      "display": "block",
+      "position": "absolute",
+      "zIndex": "1",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 240,
+        "y": 1588,
+        "w": 19,
+        "h": 19
+      }
+    },
+    {
+      "selector": "div.frame_t-lr.w-variant-db77920b-274b-9558-1ced-34e87f5b7d94.w-embed",
+      "display": "block",
+      "position": "absolute",
+      "zIndex": "1",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 259,
+        "y": 1578,
+        "w": 490,
+        "h": 19
+      }
+    },
+    {
+      "selector": "div.frame_rt.w-variant-db77920b-274b-9558-1ced-34e87f5b7d94.w-embed",
+      "display": "block",
+      "position": "absolute",
+      "zIndex": "1",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 749,
+        "y": 1588,
+        "w": 19,
+        "h": 19
+      }
+    },
+    {
+      "selector": "div.frame_r-tb.w-variant-db77920b-274b-9558-1ced-34e87f5b7d94.w-embed",
+      "display": "block",
+      "position": "absolute",
+      "zIndex": "1",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 758,
+        "y": 1607,
+        "w": 19,
+        "h": 694
+      }
+    },
+    {
+      "selector": "div.frame_rb.w-variant-db77920b-274b-9558-1ced-34e87f5b7d94.w-embed",
+      "display": "block",
+      "position": "absolute",
+      "zIndex": "1",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 749,
+        "y": 2301,
+        "w": 19,
+        "h": 19
+      }
+    },
+    {
+      "selector": "div.frame_b-lr.w-variant-db77920b-274b-9558-1ced-34e87f5b7d94.w-embed",
+      "display": "block",
+      "position": "absolute",
+      "zIndex": "1",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 259,
+        "y": 2311,
+        "w": 490,
+        "h": 19
+      }
+    },
+    {
+      "selector": "div.frame_lb.w-variant-db77920b-274b-9558-1ced-34e87f5b7d94.w-embed",
+      "display": "block",
+      "position": "absolute",
+      "zIndex": "1",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 240,
+        "y": 2301,
+        "w": 19,
+        "h": 19
+      }
+    },
+    {
+      "selector": "div.frame_fill_tb.w-variant-db77920b-274b-9558-1ced-34e87f5b7d94.w-embed",
+      "display": "block",
+      "position": "absolute",
+      "zIndex": "0",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 259,
+        "y": 1588,
+        "w": 490,
+        "h": 733
+      }
+    },
+    {
+      "selector": "div.frame_fill_lr.w-variant-db77920b-274b-9558-1ced-34e87f5b7d94.w-embed",
+      "display": "block",
+      "position": "absolute",
+      "zIndex": "0",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 240,
+        "y": 1607,
+        "w": 528,
+        "h": 694
+      }
+    },
+    {
+      "selector": "div.frame_fill-c.w-variant-db77920b-274b-9558-1ced-34e87f5b7d94.lt.w-embed",
+      "display": "block",
+      "position": "absolute",
+      "zIndex": "0",
+      "flexDirection": "row",
+      "gridTemplateColumns": "none",
+      "gap": "normal / normal",
+      "rect": {
+        "x": 240,
+        "y": 1588,
+        "w": 38,
+        "h": 38
+      }
+    }
+  ]
+}

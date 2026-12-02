@@ -1,0 +1,169 @@
+:root {
+  /* Core Surfaces & Ink */
+  --bg-cream: #f3f3ec;
+  --bg-burgundy: #340c24;
+  --bg-powder: #b5cedb;
+  --ink-navy: #17233b;
+  --ink-navy-muted: rgba(23, 35, 59, 0.6);
+  --ink-navy-disabled: rgba(23, 35, 59, 0.3);
+  --ink-navy-line: rgba(23, 35, 59, 0.1);
+  --ink-navy-bg: rgba(23, 35, 59, 0.05);
+
+  --ink-white: #ffffff;
+  --ink-white-muted: rgba(255, 255, 255, 0.8);
+  --ink-white-disabled: rgba(255, 255, 255, 0.4);
+  --ink-white-line: rgba(255, 255, 255, 0.2);
+  --ink-white-bg: rgba(255, 255, 255, 0.1);
+
+  --accent-blush: #f8bbcb;
+  --status-success: #1ba64b;
+  --status-error: #e23d3d;
+
+  /* Fluid Scale (1rem = 19.2px @1920, 14.4px @1440) */
+  --scale-ratio: 16;
+  --100svh: 100vh;
+  --offset-l: calc(48rem / var(--scale-ratio));
+  --offset-r: calc(48rem / var(--scale-ratio));
+  --grid-gap: calc(16rem / var(--scale-ratio));
+  --1-cell-v: calc(96rem / var(--scale-ratio));
+  --1-cell-h: calc(136rem / var(--scale-ratio));
+
+  --u-0: 0rem;
+  --u-1: calc(1rem / var(--scale-ratio));
+  --u-4: calc(4rem / var(--scale-ratio));
+  --u-6: calc(6rem / var(--scale-ratio));
+  --u-8: calc(8rem / var(--scale-ratio));
+  --u-12: calc(12rem / var(--scale-ratio));
+  --u-16: calc(16rem / var(--scale-ratio));
+  --u-24: calc(24rem / var(--scale-ratio));
+  --u-32: calc(32rem / var(--scale-ratio));
+  --u-40: calc(40rem / var(--scale-ratio));
+  --u-48: calc(48rem / var(--scale-ratio));
+  --u-64: calc(64rem / var(--scale-ratio));
+  --u-96: calc(96rem / var(--scale-ratio));
+  --u-160: calc(160rem / var(--scale-ratio));
+  --u-192: calc(192rem / var(--scale-ratio));
+  --u-272: calc(272rem / var(--scale-ratio));
+
+  /* Typography Families (Open CDN Substitutions) */
+  --font-display: 'Bodoni Moda', 'Playfair Display', Georgia, serif;
+  --font-accent: 'Pinyon Script', 'Brush Script MT', cursive;
+  --font-body: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, Arial, sans-serif;
+
+  /* Type Scale */
+  --h1-size: calc(192rem / var(--scale-ratio));
+  --h1-lh: 87.5%;
+  --h1-ls: -0.024em;
+
+  --h2-size: calc(136rem / var(--scale-ratio));
+  --h2-lh: 88.235%;
+  --h2-ls: -0.024em;
+
+  --h3-size: calc(96rem / var(--scale-ratio));
+  --h3-lh: 91.667%;
+  --h3-ls: -0.024em;
+
+  --h4-size: calc(63rem / var(--scale-ratio));
+  --h4-lh: 88.889%;
+  --h4-ls: -0.016em;
+
+  --h5-size: calc(40rem / var(--scale-ratio));
+  --h5-lh: 100%;
+  --h5-ls: -0.008em;
+
+  --h6-size: calc(28rem / var(--scale-ratio));
+  --h6-lh: 100%;
+  --h6-ls: 0em;
+
+  --a1-size: calc(192rem / var(--scale-ratio));
+  --a2-size: calc(120rem / var(--scale-ratio));
+  --c1-size: calc(25rem / var(--scale-ratio));
+
+  --p1-size: calc(13rem / var(--scale-ratio));
+  --p1-lh: 138.462%;
+  --p1-ls: -0.024em;
+
+  --p2-size: calc(11rem / var(--scale-ratio));
+  --p2-lh: 145.455%;
+  --p2-ls: -0.024em;
+
+  --l1-size: calc(11rem / var(--scale-ratio));
+  --l1-lh: 145.455%;
+  --l1-ls: 0.048em;
+
+  --l2-size: calc(9rem / var(--scale-ratio));
+  --l2-lh: 133.333%;
+  --l2-ls: 0.32em;
+
+  /* Motion */
+  --dur-s: 0.4s;
+  --dur-m: 0.8s;
+  --dur-l: 1.2s;
+  --ease-in-out: cubic-bezier(0.76, 0, 0.24, 1);
+  --ease-out: cubic-bezier(0.25, 1, 0.5, 1);
+  --ease-in: cubic-bezier(0.5, 0, 0.75, 0);
+  --ease: cubic-bezier(0.25, 0.1, 0.25, 1);
+  --ease-write: cubic-bezier(0.333, 0, 0.667, 1);
+
+  /* Active surface contextual defaults */
+  --surface-ink: var(--ink-navy);
+  --surface-muted: var(--ink-navy-muted);
+  --surface-line: var(--ink-navy-line);
+}
+
+html {
+  font-size: 1vw;
+  background-color: var(--bg-cream);
+  color: var(--ink-navy);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-size-adjust: 100%;
+}
+
+@media screen and (max-width: 991px) {
+  html {
+    font-size: clamp(12px, 2.25vw, 18px);
+  }
+  :root {
+    --offset-l: 1.5rem;
+    --offset-r: 1.5rem;
+    --grid-gap: 0.85rem;
+    --h1-size: 4.5rem;
+    --h2-size: 3.4rem;
+    --h3-size: 2.85rem;
+    --h4-size: 2.15rem;
+    --h5-size: 1.65rem;
+    --h6-size: 1.35rem;
+    --a1-size: 4.6rem;
+    --a2-size: 3.6rem;
+    --c1-size: 1rem;
+    --p1-size: 0.92rem;
+    --p2-size: 0.82rem;
+    --l1-size: 0.74rem;
+    --l2-size: 0.66rem;
+    --u-40: 2.5rem;
+    --u-24: 1.25rem;
+    --u-48: 1.75rem;
+    --u-64: 2.25rem;
+    --u-96: 3.5rem;
+    --u-192: 9rem;
+    --u-272: 12rem;
+  }
+}
+
+@media screen and (max-width: 479px) {
+  html {
+    font-size: clamp(12px, 3.6vw, 14px);
+  }
+  :root {
+    --offset-l: 1.1rem;
+    --offset-r: 1.1rem;
+    --h1-size: 3.05rem;
+    --h2-size: 2.35rem;
+    --h3-size: 1.95rem;
+    --h4-size: 1.55rem;
+    --h5-size: 1.28rem;
+    --a1-size: 3.45rem;
+    --a2-size: 2.75rem;
+  }
+}

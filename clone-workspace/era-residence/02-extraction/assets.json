@@ -1,0 +1,915 @@
+[
+  {
+    "route": "/",
+    "imgs": [
+      {
+        "alt": "",
+        "src": "https://www.era-residence.com/_wf/6a068da7ad91b057365bf967/6a068da7ad91b057365bf974_landscape.svg",
+        "naturalWidth": 812,
+        "naturalHeight": 372,
+        "className": "img contain"
+      },
+      {
+        "alt": "",
+        "src": "https://www.era-residence.com/_wf/6a068da7ad91b057365bf967/6a2311bd477167bbc41c9c03_e22485744735d6f17214f25b6157e9b5_preloader_bg.svg",
+        "naturalWidth": 1440,
+        "naturalHeight": 864,
+        "className": "img"
+      },
+      {
+        "alt": "",
+        "src": "https://www.era-residence.com/_wf/6a068da7ad91b057365bf967/6a25da81dce540a251389928_era-residence_gated-community_day.webp",
+        "naturalWidth": 1920,
+        "naturalHeight": 1728,
+        "className": "img h-auto hero-img"
+      },
+      {
+        "alt": "",
+        "src": "https://www.era-residence.com/_wf/6a068da7ad91b057365bf967/6a25da802c253b9e5e3d44f5_era-residence_gated-community_night.webp",
+        "naturalWidth": 1920,
+        "naturalHeight": 1728,
+        "className": "img h-auto hero-img"
+      },
+      {
+        "alt": "",
+        "src": "https://www.era-residence.com/_wf/6a0853d5dab31b18f0677081/6a150affaf1d8cc969d57dd0_img_cam_02.webp",
+        "naturalWidth": 1920,
+        "naturalHeight": 1440,
+        "className": "img"
+      },
+      {
+        "alt": "",
+        "src": "https://www.era-residence.com/_wf/6a0853d5dab31b18f0677081/6a150bbc2a39862be04f2cd5_era-residence-terrace.webp",
+        "naturalWidth": 1920,
+        "naturalHeight": 2403,
+        "className": "img"
+      },
+      {
+        "alt": "",
+        "src": "https://www.era-residence.com/_wf/6a0853d5dab31b18f0677081/6a150cc2f810e37eec2ea963_era-residence-garden.webp",
+        "naturalWidth": 1920,
+        "naturalHeight": 1491,
+        "className": "img"
+      },
+      {
+        "alt": "Modern building with flowering vines beside a rectangular swimming pool and palm trees.",
+        "src": "https://www.era-residence.com/_wf/6a068da7ad91b057365bf967/6a0f8c07861fe831459ff0d9_img_cam_05_alpha.webp",
+        "naturalWidth": 1920,
+        "naturalHeight": 1440,
+        "className": "img h-auto quote-w_bg_img"
+      },
+      {
+        "alt": "Sunlit modern terrace with cushioned sofas, wooden tables, climbing plants, and ocean view under clear sky.",
+        "src": "https://www.era-residence.com/_wf/6a068da7ad91b057365bf967/6a15723f346e4b3a6c0af26a_era-residence-terrace.webp",
+        "naturalWidth": 1920,
+        "naturalHeight": 2403,
+        "className": "img"
+      },
+      {
+        "alt": "",
+        "src": "https://www.era-residence.com/_wf/6a068da7ad91b057365bf967/6a51975c584436cfdd9e2406_loc_path.svg",
+        "naturalWidth": 1072,
+        "naturalHeight": 208,
+        "className": "img loc-path"
+      },
+      {
+        "alt": "",
+        "src": "https://www.era-residence.com/_wf/6a068da7ad91b057365bf967/6a51975cc959ee1e44045b0e_loc_path_labels.svg",
+        "naturalWidth": 1072,
+        "naturalHeight": 208,
+        "className": "img h-auto"
+      },
+      {
+        "alt": "",
+        "src": "https://www.era-residence.com/_wf/6a068da7ad91b057365bf967/6a0fa3c60405a99c8530535e_img_clouds_33.avif",
+        "naturalWidth": 1920,
+        "naturalHeight": 1073,
+        "className": "clouds is-33"
+      },
+      {
+        "alt": "",
+        "src": "https://www.era-residence.com/_wf/6a068da7ad91b057365bf967/6a0fa3c60405a99c8530535e_img_clouds_33.avif",
+        "naturalWidth": 1920,
+        "naturalHeight": 1073,
+        "className": "clouds is-33"
+      },
+      {
+        "alt": "",
+        "src": "https://www.era-residence.com/_wf/6a068da7ad91b057365bf967/6a0fa3c60405a99c8530535e_img_clouds_33.avif",
+        "naturalWidth": 1920,
+        "naturalHeight": 1073,
+        "className": "clouds is-33"
+      },
+      {
+        "alt": "",
+        "src": "https://www.era-residence.com/_wf/6a068da7ad91b057365bf967/6a0fa3c60405a99c8530535e_img_clouds_33.avif",
+        "naturalWidth": 1920,
+        "naturalHeight": 1073,
+        "className": "clouds is-33"
+      },
+      {
+        "alt": "",
+        "src": "https://www.era-residence.com/_wf/6a068da7ad91b057365bf967/6a0fa3c6685d7bb04792137a_img_clouds_47.avif",
+        "naturalWidth": 1842,
+        "naturalHeight": 960,
+        "className": "clouds is-47"
+      },
+      {
+        "alt": "",
+        "src": "https://www.era-residence.com/_wf/6a068da7ad91b057365bf967/6a0fa3c6685d7bb04792137a_img_clouds_47.avif",
+        "naturalWidth": 1842,
+        "naturalHeight": 960,
+        "className": "clouds is-47"
+      },
+      {
+        "alt": "",
+        "src": "https://www.era-residence.com/_wf/6a068da7ad91b057365bf967/6a0fa3c6685d7bb04792137a_img_clouds_47.avif",
+        "naturalWidth": 1842,
+        "naturalHeight": 960,
+        "className": "clouds is-47"
+      },
+      {
+        "alt": "",
+        "src": "https://www.era-residence.com/_wf/6a068da7ad91b057365bf967/6a0fa3c6685d7bb04792137a_img_clouds_47.avif",
+        "naturalWidth": 1842,
+        "naturalHeight": 960,
+        "className": "clouds is-47"
+      },
+      {
+        "alt": "",
+        "src": "https://www.era-residence.com/_wf/6a068da7ad91b057365bf967/6a0fa3c6c9c3c584d9d78d85_img_clouds_02.avif",
+        "naturalWidth": 1546,
+        "naturalHeight": 960,
+        "className": "clouds is-02"
+      },
+      {
+        "alt": "",
+        "src": "https://www.era-residence.com/_wf/6a068da7ad91b057365bf967/6a0fa3c6c9c3c584d9d78d85_img_clouds_02.avif",
+        "naturalWidth": 1546,
+        "naturalHeight": 960,
+        "className": "clouds is-02"
+      },
+      {
+        "alt": "",
+        "src": "https://www.era-residence.com/_wf/6a068da7ad91b057365bf967/6a0fa3c6c9c3c584d9d78d85_img_clouds_02.avif",
+        "naturalWidth": 1546,
+        "naturalHeight": 960,
+        "className": "clouds is-02"
+      },
+      {
+        "alt": "",
+        "src": "https://www.era-residence.com/_wf/6a068da7ad91b057365bf967/6a0fa3c6c9c3c584d9d78d85_img_clouds_02.avif",
+        "naturalWidth": 1546,
+        "naturalHeight": 960,
+        "className": "clouds is-02"
+      },
+      {
+        "alt": "Coastal residential complex with pools, beachfront, roads, and distant mountains under clear blue sky.",
+        "src": "https://www.era-residence.com/_wf/6a068da7ad91b057365bf967/6a15185e6803ae588479d12b_era-residence-master-plan.webp",
+        "naturalWidth": 1920,
+        "naturalHeight": 1680,
+        "className": "img h-auto"
+      },
+      {
+        "alt": "",
+        "src": "https://www.era-residence.com/_wf/6a0853d5dab31b18f0677081/6a1514d7c27920c70252da1f_era-residence-ground-floor-basement.webp",
+        "naturalWidth": 1920,
+        "naturalHeight": 1745,
+        "className": "img"
+      },
+      {
+        "alt": "",
+        "src": "https://www.era-residence.com/_wf/6a0853d5dab31b18f0677081/6a1575f46655e8c4e795ec64_era-residence-landscaping.webp",
+        "naturalWidth": 1920,
+        "naturalHeight": 2560,
+        "className": "img"
+      },
+      {
+        "alt": "",
+        "src": "https://www.era-residence.com/_wf/6a0853d5dab31b18f0677081/6a15153b797c328a9f2f5964_era-residence-terrace.webp",
+        "naturalWidth": 1920,
+        "naturalHeight": 2403,
+        "className": "img"
+      },
+      {
+        "alt": "",
+        "src": "https://www.era-residence.com/_wf/6a0853d5dab31b18f0677081/6a1512e5b24991c76981118b_era-residence-gated-community.webp",
+        "naturalWidth": 1920,
+        "naturalHeight": 1248,
+        "className": "img-p"
+      },
+      {
+        "alt": "",
+        "src": "https://www.era-residence.com/_wf/6a0853d5dab31b18f0677081/6a151264dc1dcca76fda17d9_era-residence-pool.webp",
+        "naturalWidth": 1920,
+        "naturalHeight": 1745,
+        "className": "img-p"
+      },
+      {
+        "alt": "",
+        "src": "https://www.era-residence.com/_wf/6a0853d5dab31b18f0677081/6a1573fc640c344ee0705819_era-residence-parking.webp",
+        "naturalWidth": 1920,
+        "naturalHeight": 1920,
+        "className": "img-p"
+      },
+      {
+        "alt": "",
+        "src": "https://www.era-residence.com/_wf/6a0853d5dab31b18f0677081/6a15132fe66907986a254201_era-residence-spa-%26-gym.webp",
+        "naturalWidth": 1920,
+        "naturalHeight": 1440,
+        "className": "img-p"
+      },
+      {
+        "alt": "",
+        "src": "https://www.era-residence.com/_wf/6a0853d5dab31b18f0677081/6a151382fb101ce2ca9db288_era-residence-landscaping.webp",
+        "naturalWidth": 1920,
+        "naturalHeight": 2560,
+        "className": "img-p"
+      },
+      {
+        "alt": "Outdoor seating with modern chair, ottoman, table, and orange drink in a garden with pink flowers.",
+        "src": "https://www.era-residence.com/_wf/6a068da7ad91b057365bf967/6a1571e51d50c8bcf5f4bb3d_era-residence-garden-2.webp",
+        "naturalWidth": 1920,
+        "naturalHeight": 2560,
+        "className": "img"
+      },
+      {
+        "alt": "Sunlit terrace with cushioned seating, wooden tables, plants, flowering vine canopy, and ocean in the distance.",
+        "src": "https://www.era-residence.com/_wf/6a068da7ad91b057365bf967/6a15723f346e4b3a6c0af26a_era-residence-terrace.webp",
+        "naturalWidth": 1920,
+        "naturalHeight": 2403,
+        "className": "img"
+      },
+      {
+        "alt": "",
+        "src": "https://www.era-residence.com/_wf/6a0853d5dab31b18f0677081/6a1507fddb26e71ff717c30c_img_cam_03.webp",
+        "naturalWidth": 1920,
+        "naturalHeight": 1440,
+        "className": "img"
+      },
+      {
+        "alt": "",
+        "src": "https://www.era-residence.com/_wf/6a0853d5dab31b18f0677081/6a15080748155bc8e151f5ff_img_cam_07.webp",
+        "naturalWidth": 1920,
+        "naturalHeight": 2112,
+        "className": "img"
+      },
+      {
+        "alt": "",
+        "src": "https://www.era-residence.com/_wf/6a0853d5dab31b18f0677081/6a150812aefa2e544369d4a6_img_cam_09.webp",
+        "naturalWidth": 1920,
+        "naturalHeight": 1745,
+        "className": "img"
+      },
+      {
+        "alt": "",
+        "src": "https://www.era-residence.com/_wf/6a0853d5dab31b18f0677081/6a1575180f248400b7124a46_era-residence-kitchen.webp",
+        "naturalWidth": 1920,
+        "naturalHeight": 1440,
+        "className": "img"
+      },
+      {
+        "alt": "Modern terrace apartments with green plants, flowering vines, and outdoor seating on a sunny day.",
+        "src": "https://www.era-residence.com/_wf/6a068da7ad91b057365bf967/6a0f8994091fd12c24e79c8a_img_cam_02.webp",
+        "naturalWidth": 1920,
+        "naturalHeight": 1440,
+        "className": "img"
+      },
+      {
+        "alt": "",
+        "src": "https://www.era-residence.com/_wf/6a0853d5dab31b18f0677081/6a1577b00ac578734e61941e_Unreal%20logo.svg",
+        "naturalWidth": 353,
+        "naturalHeight": 102,
+        "className": "logo b"
+      },
+      {
+        "alt": "",
+        "src": "https://www.era-residence.com/_wf/6a068da7ad91b057365bf967/6a0f88f3b81e88aabf6874e7_img_cta_1920.webp",
+        "naturalWidth": 1920,
+        "naturalHeight": 2400,
+        "className": "img-p"
+      }
+    ],
+    "svgs": [
+      {
+        "className": "",
+        "viewBox": "0 0 40 40",
+        "width": 0,
+        "height": 0
+      },
+      {
+        "className": "",
+        "viewBox": null,
+        "width": 0,
+        "height": 0
+      },
+      {
+        "className": "",
+        "viewBox": null,
+        "width": 0,
+        "height": 0
+      },
+      {
+        "className": "",
+        "viewBox": null,
+        "width": 0,
+        "height": 0
+      },
+      {
+        "className": "",
+        "viewBox": null,
+        "width": 0,
+        "height": 0
+      },
+      {
+        "className": "",
+        "viewBox": null,
+        "width": 0,
+        "height": 0
+      },
+      {
+        "className": "",
+        "viewBox": null,
+        "width": 0,
+        "height": 0
+      },
+      {
+        "className": "",
+        "viewBox": null,
+        "width": 0,
+        "height": 0
+      },
+      {
+        "className": "",
+        "viewBox": null,
+        "width": 0,
+        "height": 0
+      },
+      {
+        "className": "",
+        "viewBox": null,
+        "width": 19.1875,
+        "height": 393.0625
+      },
+      {
+        "className": "",
+        "viewBox": null,
+        "width": 19.1875,
+        "height": 19.1875
+      },
+      {
+        "className": "",
+        "viewBox": null,
+        "width": 307.234375,
+        "height": 19.1875
+      },
+      {
+        "className": "",
+        "viewBox": null,
+        "width": 19.1875,
+        "height": 19.1875
+      },
+      {
+        "className": "",
+        "viewBox": null,
+        "width": 19.1875,
+        "height": 393.0625
+      },
+      {
+        "className": "",
+        "viewBox": null,
+        "width": 19.1875,
+        "height": 19.1875
+      },
+      {
+        "className": "",
+        "viewBox": null,
+        "width": 307.234375,
+        "height": 19.1875
+      },
+      {
+        "className": "",
+        "viewBox": null,
+        "width": 19.1875,
+        "height": 19.1875
+      },
+      {
+        "className": "",
+        "viewBox": "0 0 40 40",
+        "width": 57.59375,
+        "height": 57.59375
+      },
+      {
+        "className": "",
+        "viewBox": "0 0 120 120",
+        "width": 164.88742065429688,
+        "height": 164.88742065429688
+      },
+      {
+        "className": "",
+        "viewBox": "0 0 80 80",
+        "width": 0,
+        "height": 0
+      }
+    ]
+  },
+  {
+    "route": "/apartments",
+    "imgs": [
+      {
+        "alt": "",
+        "src": "https://www.era-residence.com/_wf/6a068da7ad91b057365bf967/6a068da7ad91b057365bf974_landscape.svg",
+        "naturalWidth": 812,
+        "naturalHeight": 372,
+        "className": "img contain"
+      },
+      {
+        "alt": "",
+        "src": "https://www.era-residence.com/_wf/6a068da7ad91b057365bf967/6a2311bd477167bbc41c9c03_e22485744735d6f17214f25b6157e9b5_preloader_bg.svg",
+        "naturalWidth": 1440,
+        "naturalHeight": 864,
+        "className": "img"
+      },
+      {
+        "alt": "",
+        "src": "https://www.era-residence.com/_wf/6a0853d5dab31b18f0677081/6a54e888e523b4fb585095c4_exterior%201.jpg",
+        "naturalWidth": 3000,
+        "naturalHeight": 4000,
+        "className": "img-p"
+      },
+      {
+        "alt": "",
+        "src": "https://www.era-residence.com/_wf/6a0853d5dab31b18f0677081/6a54e86a8a1cf6dc64ae6420_terrace%20view%202.jpg",
+        "naturalWidth": 3200,
+        "naturalHeight": 4000,
+        "className": "img-p"
+      },
+      {
+        "alt": "",
+        "src": "https://www.era-residence.com/_wf/6a0853d5dab31b18f0677081/6a38473e1051ca440012729b_era-residence-ground-floor-2.webp",
+        "naturalWidth": 1920,
+        "naturalHeight": 2112,
+        "className": "img-p"
+      },
+      {
+        "alt": "",
+        "src": "https://www.era-residence.com/_wf/6a0853d5dab31b18f0677081/6a345dcc4aeb3252978ee66c_6a345c764aeb3252978e8751_11-p-2000.webp",
+        "naturalWidth": 1920,
+        "naturalHeight": 1920,
+        "className": "img contain"
+      },
+      {
+        "alt": "",
+        "src": "https://www.era-residence.com/_wf/6a0853d5dab31b18f0677081/6a345dd6f7eed0819955b9b1_6a345c762f8a29dd9c9b38d7_12-p-2000.webp",
+        "naturalWidth": 1920,
+        "naturalHeight": 1920,
+        "className": "img contain"
+      },
+      {
+        "alt": "",
+        "src": "https://www.era-residence.com/_wf/6a0853d5dab31b18f0677081/6a345de013d19bbf6d51e69a_6a345c7619f7f97bbc89d475_31-p-2000.webp",
+        "naturalWidth": 1920,
+        "naturalHeight": 1920,
+        "className": "img contain"
+      },
+      {
+        "alt": "",
+        "src": "https://www.era-residence.com/_wf/6a0853d5dab31b18f0677081/6a345dedc369de219bae7b17_6a345c76c1fcff139914bf10_32-p-2000.webp",
+        "naturalWidth": 1920,
+        "naturalHeight": 1920,
+        "className": "img contain"
+      },
+      {
+        "alt": "",
+        "src": "https://www.era-residence.com/_wf/6a0853d5dab31b18f0677081/6a345df71705fd78aaaff79b_6a345c7622a1a12b6817e697_33-p-2000.webp",
+        "naturalWidth": 1920,
+        "naturalHeight": 1920,
+        "className": "img contain"
+      },
+      {
+        "alt": "",
+        "src": "https://www.era-residence.com/_wf/6a0853d5dab31b18f0677081/6a345e0044b8416906f493e0_6a345c761bb0eb457f544c19_34-p-2000.webp",
+        "naturalWidth": 1920,
+        "naturalHeight": 1920,
+        "className": "img contain"
+      },
+      {
+        "alt": "",
+        "src": "https://www.era-residence.com/_wf/6a0853d5dab31b18f0677081/6a345e0a1c8514388518ec54_6a345c7661bb6f90181aecf7_111-p-2000.webp",
+        "naturalWidth": 1920,
+        "naturalHeight": 1920,
+        "className": "img contain"
+      },
+      {
+        "alt": "",
+        "src": "https://www.era-residence.com/_wf/6a0853d5dab31b18f0677081/6a345e117400e78c68c15016_6a345c76e6cffe217741c680_112-p-2000.webp",
+        "naturalWidth": 1920,
+        "naturalHeight": 1920,
+        "className": "img contain"
+      },
+      {
+        "alt": "",
+        "src": "https://www.era-residence.com/_wf/6a0853d5dab31b18f0677081/6a345e196bdcca24333bf197_6a345c76afaf96dac2a461df_113-p-2000.webp",
+        "naturalWidth": 1920,
+        "naturalHeight": 1920,
+        "className": "img contain"
+      },
+      {
+        "alt": "",
+        "src": "https://www.era-residence.com/_wf/6a0853d5dab31b18f0677081/6a345e25b4cc4746b16f1222_6a345c7619f7f97bbc89d472_114_1-p-2000.webp",
+        "naturalWidth": 1920,
+        "naturalHeight": 1920,
+        "className": "img contain"
+      },
+      {
+        "alt": "",
+        "src": "https://www.era-residence.com/_wf/6a0853d5dab31b18f0677081/6a345e3022a1a12b68187810_6a345c75afaf96dac2a4619d_121-p-2000.webp",
+        "naturalWidth": 1920,
+        "naturalHeight": 1920,
+        "className": "img contain"
+      },
+      {
+        "alt": "",
+        "src": "https://www.era-residence.com/_wf/6a0853d5dab31b18f0677081/6a345e3932d3f4f169cf01e7_6a345c762f8a29dd9c9b38ab_122-p-2000.webp",
+        "naturalWidth": 1920,
+        "naturalHeight": 1920,
+        "className": "img contain"
+      },
+      {
+        "alt": "",
+        "src": "https://www.era-residence.com/_wf/6a0853d5dab31b18f0677081/6a345e4a1a02c0931ef15e54_6a345c76bd54890c94c2d280_123-p-2000.webp",
+        "naturalWidth": 1920,
+        "naturalHeight": 1920,
+        "className": "img contain"
+      },
+      {
+        "alt": "",
+        "src": "https://www.era-residence.com/_wf/6a0853d5dab31b18f0677081/6a345e5b8b0ac7820f95f6ff_6a345c7668c723c7c1bc2fcd_124-p-2000.webp",
+        "naturalWidth": 1920,
+        "naturalHeight": 1920,
+        "className": "img contain"
+      },
+      {
+        "alt": "",
+        "src": "https://www.era-residence.com/_wf/6a0853d5dab31b18f0677081/6a345e62bd54890c94c3ad95_6a345c76f340b7301bf20530_131-p-2000.webp",
+        "naturalWidth": 1920,
+        "naturalHeight": 1920,
+        "className": "img contain"
+      },
+      {
+        "alt": "",
+        "src": "https://www.era-residence.com/_wf/6a0853d5dab31b18f0677081/6a345e731c85143885191213_6a345c78b4cc4746b16e875d_132-p-2000.webp",
+        "naturalWidth": 1920,
+        "naturalHeight": 1920,
+        "className": "img contain"
+      },
+      {
+        "alt": "",
+        "src": "https://www.era-residence.com/_wf/6a0853d5dab31b18f0677081/6a345e7d1c85143885191444_6a345c786da993be14f64ed5_133-p-2000.webp",
+        "naturalWidth": 1920,
+        "naturalHeight": 1920,
+        "className": "img contain"
+      },
+      {
+        "alt": "",
+        "src": "https://www.era-residence.com/_wf/6a0853d5dab31b18f0677081/6a345e8777dddf106288b222_6a345c7844b8416906f3ffd8_134-p-2000.webp",
+        "naturalWidth": 1920,
+        "naturalHeight": 1920,
+        "className": "img contain"
+      },
+      {
+        "alt": "",
+        "src": "https://www.era-residence.com/_wf/6a0853d5dab31b18f0677081/6a345e91f6eb25dc22b1f05a_6a345c7827147ebfc4bc0f4b_211-p-2000.webp",
+        "naturalWidth": 1920,
+        "naturalHeight": 1920,
+        "className": "img contain"
+      },
+      {
+        "alt": "",
+        "src": "https://www.era-residence.com/_wf/6a0853d5dab31b18f0677081/6a345e98d4cbbca7e411b626_6a345c78b492933cc245ff76_212-p-2000.webp",
+        "naturalWidth": 1920,
+        "naturalHeight": 1920,
+        "className": "img contain"
+      },
+      {
+        "alt": "",
+        "src": "https://www.era-residence.com/_wf/6a0853d5dab31b18f0677081/6a345ea9e8b7f65792d46d07_6a345c78ac4c78a4157613a6_213-p-2000.webp",
+        "naturalWidth": 1920,
+        "naturalHeight": 1920,
+        "className": "img contain"
+      },
+      {
+        "alt": "",
+        "src": "https://www.era-residence.com/_wf/6a0853d5dab31b18f0677081/6a345eb1bcec9ace0219ebbb_6a345c78ac4c78a4157613a3_221-p-2000.webp",
+        "naturalWidth": 1920,
+        "naturalHeight": 1920,
+        "className": "img contain"
+      },
+      {
+        "alt": "",
+        "src": "https://www.era-residence.com/_wf/6a0853d5dab31b18f0677081/6a345ebd8f01ce67d4e9dd40_6a345c789c5162a25ad50df3_222-p-2000.webp",
+        "naturalWidth": 1920,
+        "naturalHeight": 1920,
+        "className": "img contain"
+      },
+      {
+        "alt": "",
+        "src": "https://www.era-residence.com/_wf/6a0853d5dab31b18f0677081/6a345ec5f7eed0819956088f_6a345c788f01ce67d4e9365b_223-p-2000.webp",
+        "naturalWidth": 1920,
+        "naturalHeight": 1920,
+        "className": "img contain"
+      },
+      {
+        "alt": "",
+        "src": "https://www.era-residence.com/_wf/6a0853d5dab31b18f0677081/6a345ecdac4c78a41576f45f_6a345c78a24587924e09d9dc_224-p-2000.webp",
+        "naturalWidth": 1920,
+        "naturalHeight": 1920,
+        "className": "img contain"
+      },
+      {
+        "alt": "",
+        "src": "https://www.era-residence.com/_wf/6a068da7ad91b057365bf967/6a1571e51d50c8bcf5f4bb3d_era-residence-garden-2.webp",
+        "naturalWidth": 1920,
+        "naturalHeight": 2560,
+        "className": "img-p"
+      }
+    ],
+    "svgs": [
+      {
+        "className": "",
+        "viewBox": "0 0 40 40",
+        "width": 0,
+        "height": 0
+      },
+      {
+        "className": "",
+        "viewBox": null,
+        "width": 0,
+        "height": 0
+      },
+      {
+        "className": "",
+        "viewBox": null,
+        "width": 0,
+        "height": 0
+      },
+      {
+        "className": "",
+        "viewBox": null,
+        "width": 0,
+        "height": 0
+      },
+      {
+        "className": "",
+        "viewBox": null,
+        "width": 0,
+        "height": 0
+      },
+      {
+        "className": "",
+        "viewBox": null,
+        "width": 0,
+        "height": 0
+      },
+      {
+        "className": "",
+        "viewBox": null,
+        "width": 0,
+        "height": 0
+      },
+      {
+        "className": "",
+        "viewBox": null,
+        "width": 0,
+        "height": 0
+      },
+      {
+        "className": "",
+        "viewBox": null,
+        "width": 0,
+        "height": 0
+      },
+      {
+        "className": "",
+        "viewBox": null,
+        "width": 19.1875,
+        "height": 393.0625
+      },
+      {
+        "className": "",
+        "viewBox": null,
+        "width": 19.1875,
+        "height": 19.1875
+      },
+      {
+        "className": "",
+        "viewBox": null,
+        "width": 307.234375,
+        "height": 19.1875
+      },
+      {
+        "className": "",
+        "viewBox": null,
+        "width": 19.1875,
+        "height": 19.1875
+      },
+      {
+        "className": "",
+        "viewBox": null,
+        "width": 19.1875,
+        "height": 393.0625
+      },
+      {
+        "className": "",
+        "viewBox": null,
+        "width": 19.1875,
+        "height": 19.1875
+      },
+      {
+        "className": "",
+        "viewBox": null,
+        "width": 307.234375,
+        "height": 19.1875
+      },
+      {
+        "className": "",
+        "viewBox": null,
+        "width": 19.1875,
+        "height": 19.1875
+      },
+      {
+        "className": "",
+        "viewBox": "0 0 40 40",
+        "width": 57.59375,
+        "height": 57.59375
+      },
+      {
+        "className": "",
+        "viewBox": "0 0 120 120",
+        "width": 225.25033569335938,
+        "height": 225.25033569335938
+      },
+      {
+        "className": "",
+        "viewBox": "0 0 80 80",
+        "width": 0,
+        "height": 0
+      }
+    ]
+  },
+  {
+    "route": "/contact",
+    "imgs": [
+      {
+        "alt": "",
+        "src": "https://www.era-residence.com/_wf/6a068da7ad91b057365bf967/6a068da7ad91b057365bf974_landscape.svg",
+        "naturalWidth": 812,
+        "naturalHeight": 372,
+        "className": "img contain"
+      },
+      {
+        "alt": "",
+        "src": "https://www.era-residence.com/_wf/6a068da7ad91b057365bf967/6a2311bd477167bbc41c9c03_e22485744735d6f17214f25b6157e9b5_preloader_bg.svg",
+        "naturalWidth": 1440,
+        "naturalHeight": 864,
+        "className": "img"
+      },
+      {
+        "alt": "",
+        "src": "https://www.era-residence.com/_wf/6a068da7ad91b057365bf967/6a258c1f74c3435f82f4f129_map_sales-office.svg",
+        "naturalWidth": 1440,
+        "naturalHeight": 760,
+        "className": "img h-auto"
+      },
+      {
+        "alt": "",
+        "src": "https://www.era-residence.com/_wf/6a068da7ad91b057365bf967/6a1507d9c527d247564a1cd7_img_cam_09.webp",
+        "naturalWidth": 1920,
+        "naturalHeight": 1745,
+        "className": "img-p"
+      }
+    ],
+    "svgs": [
+      {
+        "className": "",
+        "viewBox": "0 0 40 40",
+        "width": 57.59375,
+        "height": 57.59375
+      },
+      {
+        "className": "",
+        "viewBox": null,
+        "width": 28.796875,
+        "height": 964.8125
+      },
+      {
+        "className": "",
+        "viewBox": null,
+        "width": 28.796875,
+        "height": 28.796875
+      },
+      {
+        "className": "",
+        "viewBox": null,
+        "width": 1804.8125,
+        "height": 28.796875
+      },
+      {
+        "className": "",
+        "viewBox": null,
+        "width": 28.796875,
+        "height": 28.796875
+      },
+      {
+        "className": "",
+        "viewBox": null,
+        "width": 28.796875,
+        "height": 964.8125
+      },
+      {
+        "className": "",
+        "viewBox": null,
+        "width": 28.796875,
+        "height": 28.796875
+      },
+      {
+        "className": "",
+        "viewBox": null,
+        "width": 1804.8125,
+        "height": 28.796875
+      },
+      {
+        "className": "",
+        "viewBox": null,
+        "width": 28.796875,
+        "height": 28.796875
+      },
+      {
+        "className": "",
+        "viewBox": null,
+        "width": 19.1875,
+        "height": 393.0625
+      },
+      {
+        "className": "",
+        "viewBox": null,
+        "width": 19.1875,
+        "height": 19.1875
+      },
+      {
+        "className": "",
+        "viewBox": null,
+        "width": 307.234375,
+        "height": 19.1875
+      },
+      {
+        "className": "",
+        "viewBox": null,
+        "width": 19.1875,
+        "height": 19.1875
+      },
+      {
+        "className": "",
+        "viewBox": null,
+        "width": 19.1875,
+        "height": 393.0625
+      },
+      {
+        "className": "",
+        "viewBox": null,
+        "width": 19.1875,
+        "height": 19.1875
+      },
+      {
+        "className": "",
+        "viewBox": null,
+        "width": 307.234375,
+        "height": 19.1875
+      },
+      {
+        "className": "",
+        "viewBox": null,
+        "width": 19.1875,
+        "height": 19.1875
+      },
+      {
+        "className": "",
+        "viewBox": "0 0 40 40",
+        "width": 57.59375,
+        "height": 57.59375
+      },
+      {
+        "className": "",
+        "viewBox": "0 0 120 120",
+        "width": 163.1875,
+        "height": 163.1875
+      },
+      {
+        "className": "",
+        "viewBox": "0 0 80 80",
+        "width": 0,
+        "height": 0
+      }
+    ]
+  }
+]

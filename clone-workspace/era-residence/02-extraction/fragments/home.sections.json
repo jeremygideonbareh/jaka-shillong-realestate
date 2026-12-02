@@ -1,0 +1,182 @@
+[
+  {
+    "index": 0,
+    "id": null,
+    "className": "theme_on-color",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(23, 35, 59)",
+    "height": 0,
+    "textPreview": "SELECT AN APARTMENT SELECT AN APARTMENT BOOK A CALL BOOK A CALL CONTACT CONTACT 00 SCROLL"
+  },
+  {
+    "index": 1,
+    "id": "hero",
+    "className": "section clip theme_on-color",
+    "bg": "rgb(52, 12, 36)",
+    "color": "rgb(23, 35, 59)",
+    "height": 6360,
+    "textPreview": "ERA RESIDENCE Estepona A PLACE BY DAY BY DAY BY NIGHT BY NIGHT TO RETURN TO VIEW AVAILABLE APARTMENTS VIEW AVAILABLE APARTMENTS"
+  },
+  {
+    "index": 2,
+    "id": null,
+    "className": "section arch clip theme_on-brand",
+    "bg": "rgb(181, 206, 219)",
+    "color": "rgb(23, 35, 59)",
+    "height": 960,
+    "textPreview": "COSTA DEL SOL A PLACE TO LIVE — TO RETURNYEAR AFTER YEAR THREE REASONS TO CHOOSE ERA"
+  },
+  {
+    "index": 3,
+    "id": null,
+    "className": "section z-2 theme_on-brand",
+    "bg": "rgb(181, 206, 219)",
+    "color": "rgb(23, 35, 59)",
+    "height": 1080,
+    "textPreview": "1 2 REAL-LIFE LOCATION Nestled between pristine beaches, world-class golf courses and exclusive wellness clubs, EraResidence offers a rare balance of seclusion "
+  },
+  {
+    "index": 4,
+    "id": null,
+    "className": "section z-2 theme_on-brand",
+    "bg": "rgb(181, 206, 219)",
+    "color": "rgb(23, 35, 59)",
+    "height": 1440,
+    "textPreview": "INSTEAD OF CORRIDORS, WALKING PATHSCONNECT THE APARTMENTS — MAKING ERA RESIDENCEFEEL CLOSER TO A GROUP OF PRIVATE HOMES THAN ASTANDARD ARCHITECTURE TEAM ERA RES"
+  },
+  {
+    "index": 5,
+    "id": null,
+    "className": "section clip",
+    "bg": "rgb(243, 243, 236)",
+    "color": "rgb(23, 35, 59)",
+    "height": 6019,
+    "textPreview": "THE CONCEPT ERA RESIDENCES IS A BOUTIQUE GATED COMMUNITY OFONLY 25 RESIDENCES, DESIGNED AROUND PRIVACY,WELLBEING AND TIMELESS MEDITERRANEAN LIVING Inspired by t"
+  },
+  {
+    "index": 6,
+    "id": null,
+    "className": "section clip theme_on-color",
+    "bg": "rgb(52, 12, 36)",
+    "color": "rgb(23, 35, 59)",
+    "height": 1680,
+    "textPreview": "NEW GOLDEN MILE,ESTEPONA Costa del Sol Spain"
+  },
+  {
+    "index": 7,
+    "id": null,
+    "className": "section theme_on-brand",
+    "bg": "rgb(181, 206, 219)",
+    "color": "rgb(23, 35, 59)",
+    "height": 1080,
+    "textPreview": "BEDROOMS 3 AREA UP TO 178 — 202 M² Private basement, direct outdoor access anda dedicated lower level. EXPLORE GROUND + BASEMENT EXPLORE GROUND + BASEMENT GROUN"
+  },
+  {
+    "index": 8,
+    "id": null,
+    "className": "section clip theme_on-brand",
+    "bg": "rgb(181, 206, 219)",
+    "color": "rgb(23, 35, 59)",
+    "height": 1140,
+    "textPreview": "A PLACE TO LIVE — TO RETURNYEAR AFTER YEAR RESIDENCES RANGE FROM 104 TO 244 SQ.M., OFFERINGSPACIOUS SINGLE LEVEL AND DUPLEX LAYOUTS WITHGENEROUS TERRACES AND RO"
+  },
+  {
+    "index": 9,
+    "id": null,
+    "className": "amen-scroll-area",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(23, 35, 59)",
+    "height": 3660,
+    "textPreview": "GATED COMMUNITY INSTEAD OF CORRIDORS, WALKING PATHSCONNECT THE APARTMENTS — MAKING ERA RESIDENCEFEEL CLOSER TO A GROUP OF PRIVATE HOMES THAN ASTANDARD GATED COM"
+  },
+  {
+    "index": 10,
+    "id": null,
+    "className": "section arch clip",
+    "bg": "rgb(243, 243, 236)",
+    "color": "rgb(23, 35, 59)",
+    "height": 3972,
+    "textPreview": "THE SPACE TO Live in OPTIONAL UPGRADES ARE AVAILABLE:• PRIVATE JACUZZI• EV CHARGING POINT INSTALLATION• PHOTOVOLTAIC PANELS EVERY DETAIL WAS SELECTED TO CREATEH"
+  },
+  {
+    "index": 11,
+    "id": null,
+    "className": "section clip",
+    "bg": "rgb(243, 243, 236)",
+    "color": "rgb(23, 35, 59)",
+    "height": 4266,
+    "textPreview": "ARCHITECTURE THE ARCHITECTURE OF ERA RESIDENCES BALANCES CLEAN CONTEMPORARY LINES WITH MEDITERRANEAN WARMTH AND TEXTURE BY SCHIEMANN WEYERS ARCHITECTS OCWA ARCH"
+  },
+  {
+    "index": 12,
+    "id": null,
+    "className": "section clip",
+    "bg": "rgb(243, 243, 236)",
+    "color": "rgb(23, 35, 59)",
+    "height": 1091,
+    "textPreview": "A PLACE TO LIVE — TO RETURNYEAR AFTER YEAR DEVELOPER Swiss Technology S.L. SALES & MARKETING Unreal Estate Group LICENSE OBTAINED The project holds all required"
+  },
+  {
+    "index": 13,
+    "id": null,
+    "className": "section theme_on-color",
+    "bg": "rgb(52, 12, 36)",
+    "color": "rgb(23, 35, 59)",
+    "height": 2106,
+    "textPreview": "A SHORT CONVERSATION IS ENOUGH TO UNDERSTAND WHICH APARTMENT FITS YOUR USECASE — WHETHER IT IS A FAMILY SECOND HOME, A LONGER STAY, OR A PLACE TO RETURN TOYEAR "
+  },
+  {
+    "index": 14,
+    "id": null,
+    "className": "section theme_on-dark",
+    "bg": "rgb(52, 12, 36)",
+    "color": "rgb(23, 35, 59)",
+    "height": 1080,
+    "textPreview": "TO TOP +34 (655) 408-648 SALES OFFICE AVENIDA LITORAL, 29680 ESTEPONA, MÁLAGA, SPAIN AVENIDA LITORAL, 29680 ESTEPONA, MÁLAGA, SPAIN ERA RESIDENCE. ©2026 ALL RIG"
+  },
+  {
+    "index": 15,
+    "id": null,
+    "className": "modal",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(23, 35, 59)",
+    "height": 1080,
+    "textPreview": "Book a call LEAVE YOUR DETAILS AND WE WILL GET BACK TO YOU WITHIN 24 HOURS. NAME: EMAIL: PHONE: MESSAGE: By submitting, you agree to our Privacy policy SUBMIT S"
+  },
+  {
+    "index": 16,
+    "id": null,
+    "className": "modal menu theme_on-dark",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(23, 35, 59)",
+    "height": 0,
+    "textPreview": "TheMenuHomeHomeSelect an ApartmentSelect an ApartmentBook a callBook a callContactContact"
+  },
+  {
+    "index": 17,
+    "id": null,
+    "className": "floating-tips w-dyn-list",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(23, 35, 59)",
+    "height": 1080,
+    "textPreview": ""
+  },
+  {
+    "index": 18,
+    "id": null,
+    "className": "floating-tips w-dyn-list",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(23, 35, 59)",
+    "height": 1080,
+    "textPreview": ""
+  },
+  {
+    "index": 19,
+    "id": null,
+    "className": "modal show w-dyn-list",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(23, 35, 59)",
+    "height": 1080,
+    "textPreview": ""
+  }
+]

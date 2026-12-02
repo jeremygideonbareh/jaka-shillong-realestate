@@ -1,0 +1,17 @@
+{
+  "name": "era-residence",
+  "target_url": "https://www.era-residence.com",
+  "viewports": {
+    "desktop": { "width": 1920, "height": 1080 },
+    "tablet": { "width": 768, "height": 1024 },
+    "mobile": { "width": 375, "height": 667 }
+  },
+  "pages": ["/", "/apartments", "/contact"],
+  "clone_pages": ["/", "/properties.html", "/contact.html"],
+  "stack": "vite-vanilla-gsap-lenis",
+  "scope": "interactive",
+  "gate": {
+    "max_failed_assertions": 0,
+    "require_clean_build": true
+  }
+}

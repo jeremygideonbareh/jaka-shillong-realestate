@@ -1,0 +1,16 @@
+{
+  "stage": "CONVERGED-PASS",
+  "tasks": {
+    "skill_installed": true,
+    "workspace_initialized": true,
+    "recon_complete": true,
+    "extraction_complete": true,
+    "design_spec_complete": true,
+    "architecture_complete": true,
+    "artwork_complete": true,
+    "build_foundation_complete": true,
+    "build_pages_complete": true,
+    "qa_passed": true,
+    "polish_complete": true
+  }
+}

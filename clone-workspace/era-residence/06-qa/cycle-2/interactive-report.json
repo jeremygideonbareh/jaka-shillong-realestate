@@ -1,0 +1,20 @@
+{
+  "overflow_tablet": "pass",
+  "overflow_mobile": "pass",
+  "preloader": "pass",
+  "cookies": "pass",
+  "hero_night": "pass",
+  "hero_pin": "pass",
+  "value_carousel": "pass",
+  "aerial_drag": "pass",
+  "aerial_pin": "pass",
+  "typology_carousel": "pass",
+  "amenities_tab": "pass",
+  "space_gallery": "pass",
+  "accordion": "pass",
+  "book_modal": "pass",
+  "properties_filter": "pass",
+  "contact_map": "pass",
+  "console_errors": [],
+  "failed_requests": []
+}

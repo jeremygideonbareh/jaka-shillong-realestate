@@ -1,0 +1,20 @@
+[
+  {
+    "action_slug": "hero-by-night",
+    "trigger": "by night",
+    "kind": "click",
+    "captured": true
+  },
+  {
+    "action_slug": "hotspot-pin-1",
+    "trigger": ".pin_dot",
+    "kind": "click",
+    "captured": true
+  },
+  {
+    "action_slug": "book-a-call-modal",
+    "trigger": "BOOK A CALL",
+    "kind": "click",
+    "captured": true
+  }
+]

@@ -1,0 +1,10 @@
+node_modules/
+public/assets/raw/
+clone-workspace/era-residence/01-recon/screenshots/
+clone-workspace/era-residence/02-extraction/era-app.js
+clone-workspace/era-residence/02-extraction/era-slater.js
+clone-workspace/era-residence/02-extraction/era-webflow.css
+clone-workspace/era-residence/02-extraction/all-styles.json
+clone-workspace/era-residence/02-extraction/fragments/*.dom.html
+.DS_Store
+Thumbs.db

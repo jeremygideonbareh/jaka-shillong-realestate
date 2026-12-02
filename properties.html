@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Properties — JAKA Shillong Real Estate</title>
+    <meta name="description" content="Explore residential plots, 3-storey solar homes, and scenic hilltop land across Mawlai, Laitkor, Langkyrding, Tynring, and New Shillong." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400&family=Pinyon+Script&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./src/styles/tokens.css" />
+    <link rel="stylesheet" href="./src/styles/base.css" />
+    <link rel="stylesheet" href="./src/styles/components.css" />
+    <link rel="stylesheet" href="./src/styles/home.css" />
+    <link rel="stylesheet" href="./src/styles/properties.css" />
+  </head>
+  <body class="theme-cream">
+    <div class="route-curtain" data-route-curtain aria-hidden="true"></div>
+
+    <header class="site-header theme_on-light" data-theme-target>
+      <a href="./index.html" class="header-logo" aria-label="JAKA Shillong Home">
+        <svg class="header-logo_ring" viewBox="0 0 120 120" fill="none">
+          <defs><path id="logoCirclePathP" d="M 60,60 m -44,0 a 44,44 0 1,1 88,0 a 44,44 0 1,1 -88,0" /></defs>
+          <text fill="currentColor" font-size="8.2" font-weight="700" letter-spacing="3.2">
+            <textPath href="#logoCirclePathP">JAKA SHILLONG · REAL ESTATE · </textPath>
+          </text>
+        </svg>
+        <svg class="header-logo_center" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M32 6 C37 17, 37 25, 32 32 C27 25, 27 17, 32 6 Z" />
+          <path d="M32 58 C37 47, 37 39, 32 32 C27 39, 27 47, 32 58 Z" />
+          <path d="M6 32 C17 27, 25 27, 32 32 C25 37, 17 37, 6 32 Z" />
+          <path d="M58 32 C47 27, 39 27, 32 32 C39 37, 47 37, 58 32 Z" />
+        </svg>
+      </a>
+
+      <nav class="header-nav" aria-label="Primary">
+        <a href="./properties.html" class="nav-primary-link">
+          <span class="nav-line">SELECT</span>
+          <span class="nav-line">A PROPERTY</span>
+        </a>
+        <div class="nav-secondary-links">
+          <button type="button" class="nav-item-btn l2" data-modal-cta-open>
+            <span class="roll-stack"><span>BOOK A CALL</span><span>BOOK A CALL</span></span>
+          </button>
+          <a href="./contact.html" class="nav-item-btn l2">
+            <span class="roll-stack"><span>CONTACT</span><span>CONTACT</span></span>
+          </a>
+        </div>
+      </nav>
+
+      <button type="button" class="btn-menu l1" data-menu-toggle aria-expanded="false" aria-label="Toggle Menu">
+        <span>MENU</span>
+        <span class="btn-menu_dots" aria-hidden="true"><span></span><span></span></span>
+      </button>
+    </header>
+
+    <div class="props-breadcrumb l2">HOME &nbsp; / &nbsp; SELECT A PROPERTY</div>
+
+    <div class="modal-menu" data-modal-menu aria-hidden="true">
+      <div class="modal-menu_head">
+        <div class="a2" style="color:var(--ink-white); transform:rotate(-8deg);">The</div>
+        <div class="h2" style="color:var(--ink-white);">Menu</div>
+      </div>
+      <nav class="modal-menu_list">
+        <a href="./index.html" class="modal-menu_link" data-menu-close>Home</a>
+        <a href="./properties.html" class="modal-menu_link" data-menu-close>Select a Property</a>
+        <button type="button" class="modal-menu_link" data-modal-cta-open>Book a Call</button>
+        <a href="./contact.html" class="modal-menu_link" data-menu-close>Contact</a>
+      </nav>
+      <div class="modal-menu_foot l2"><span>+91 98622 15517</span></div>
+    </div>
+
+    <main class="props-page" data-surface="cream">
+      <div class="container">
+        <div class="props-head">
+          <h1 class="h2">PROPERTIES</h1>
+          <div class="h2" data-props-count>15</div>
+        </div>
+
+        <div class="props-filter-bar">
+          <div class="filter-select-group">
+            <label class="l1 reg" for="f-type">CATEGORY:</label>
+            <select id="f-type" data-filter-type>
+              <option value="all">ALL</option>
+              <option value="house">HILLSIDE HOMES</option>
+              <option value="plot">RESIDENTIAL PLOTS</option>
+              <option value="viewpoint">SCENIC &amp; HIGHWAY</option>
+            </select>
+          </div>
+          <div class="filter-select-group">
+            <label class="l1 reg" for="f-zone">ZONE:</label>
+            <select id="f-zone" data-filter-zone>
+              <option value="all">ALL ZONES</option>
+              <option value="Mawlai">MAWLAI</option>
+              <option value="Laitkor">LAITKOR</option>
+              <option value="New Shillong">NEW SHILLONG</option>
+              <option value="Shillong East">SHILLONG EAST</option>
+              <option value="Shillong Urban">SHILLONG URBAN</option>
+              <option value="Upper Shillong">UPPER SHILLONG</option>
+            </select>
+          </div>
+          <div class="filter-select-group">
+            <label class="l1 reg" for="f-sort">SORT BY:</label>
+            <select id="f-sort" data-filter-sort>
+              <option value="featured">FEATURED</option>
+              <option value="area-desc">AREA: HIGH TO LOW</option>
+              <option value="rate-asc">RATE: LOW TO HIGH</option>
+            </select>
+          </div>
+          <button type="button" class="filter-reset-btn l1" data-filter-reset>RESET</button>
+        </div>
+
+        <div class="props-grid" data-props-grid></div>
+
+        <div class="props-empty" data-props-empty>
+          <div class="a2" style="transform:rotate(-8deg);">nothing found</div>
+          <p class="p1" style="color:var(--ink-navy-muted);">We didn’t find any Shillong listing matching those filters. Reset filters or message us directly for off-market plots from our 687+ archive.</p>
+          <button type="button" class="btn-pill" data-filter-reset><span class="btn-pill_text l1">RESET FILTERS</span></button>
+        </div>
+      </div>
+
+      <section class="prefooter-section" data-surface="dark">
+        <div class="prefooter-bg"><img src="./assets/space-terrace.webp" alt="Shillong hill vista" /></div>
+        <div class="prefooter-inner">
+          <h2 class="h1 a-center" style="color:var(--ink-white);">ARRANGE A SITE WALK</h2>
+          <h3 class="h4 a-center" style="color:var(--ink-white);">CALL +91 98622 15517</h3>
+          <button type="button" class="btn-circle" data-modal-cta-open data-magnetic style="color:var(--ink-white);">
+            <svg class="btn-circle_svg" viewBox="0 0 216 216">
+              <circle class="btn-circle_track" cx="108" cy="108" r="103.5" />
+              <circle class="btn-circle_arc" cx="108" cy="108" r="103.5" />
+            </svg>
+            <span class="btn-circle_label l2">BOOK A CALL</span>
+          </button>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer" data-surface="dark">
+      <div class="footer_top"><button type="button" class="footer_to-top l2" data-scroll-top>TO TOP ↑</button></div>
+      <div class="footer_center">
+        <a href="tel:+919862215517" class="footer_phone">+91 98622 15517</a>
+        <div class="footer_address l2">
+          <span>BASE IN SHILLONG, MEGHALAYA, INDIA</span>
+          <a href="https://www.instagram.com/jaka_shillong_realestate" target="_blank" rel="noopener" style="text-decoration:underline;">INSTAGRAM · @JAKA_SHILLONG_REALESTATE</a>
+        </div>
+      </div>
+      <div class="footer_bottom l2">
+        <div class="footer_legal"><span>JAKA SHILLONG REAL ESTATE. ©2026 ALL RIGHTS RESERVED</span></div>
+        <div class="footer_credits"><span>25°34'44"N · 91°53'36"E</span></div>
+      </div>
+    </footer>
+
+    <!-- Book a Call Modal -->
+    <div class="modal" data-modal-cta aria-hidden="true" role="dialog" aria-modal="true" aria-label="Book a Call">
+      <div class="modal_over" data-modal-cta-close></div>
+      <div class="modal_cta_c">
+        <button type="button" class="modal_cta_close" data-modal-cta-close aria-label="Close modal">×</button>
+        <div class="modal_cta_l">
+          <div class="modal_cta_a a2">Book a call</div>
+          <p class="l2" style="max-width:190px;">LEAVE YOUR DETAILS AND WE WILL GET BACK TO YOU WITHIN 24 HOURS.</p>
+        </div>
+        <div class="modal_cta_mid"><div class="modal_cta_mid_line"></div><div class="modal_cta_mid_line"></div></div>
+        <form class="modal_cta_r">
+          <div>
+            <div class="modal_form_row"><label class="l2" for="p-name">NAME:</label><input id="p-name" name="name" type="text" required /></div>
+            <div class="modal_form_row"><label class="l2" for="p-email">EMAIL:</label><input id="p-email" name="email" type="email" /></div>
+            <div class="modal_form_row"><label class="l2" for="p-phone">PHONE:</label><input id="p-phone" name="phone" type="tel" required /></div>
+            <div class="modal_form_row"><label class="l2" for="p-msg">MESSAGE:</label><textarea id="p-msg" name="message" rows="2"></textarea></div>
+            <p class="p2" data-modal-status style="margin-top:var(--u-12);"></p>
+          </div>
+          <div class="modal_form_foot">
+            <a data-modal-wa href="https://wa.me/919862215517" target="_blank" rel="noopener" class="p2" style="text-decoration:underline;">WhatsApp +91 98622 15517</a>
+            <button type="submit" class="btn-pill"><span class="btn-pill_text l1">SUBMIT</span></button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <script type="module" src="./src/js/properties.js"></script>
+  </body>
+</html>
