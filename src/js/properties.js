@@ -61,7 +61,7 @@ function renderCatalog() {
     const pillars = [
       {
         title: 'Heritage Resilience',
-        desc: 'Meghalaya plots and Assam-type structures selected for sound drainage, Khasi stone footing, and clear approach roads.'
+        desc: 'Assam-type homes answer the hills with Khasi stone footings, timber frames, and steep roofs that shed the monsoon.'
       },
       {
         title: 'UPVC Architectural Upgrade',
@@ -111,7 +111,7 @@ function renderCatalog() {
         const pCard = document.createElement('aside');
         pCard.className = 'prop-card pillar-card';
         pCard.innerHTML = `
-          <span class="l2">JAKA STANDARD</span>
+          <span class="l2">HILL BUILDING</span>
           <h3 class="h5">${pillars[0].title}</h3>
           <p class="p1">${pillars[0].desc}</p>
         `;

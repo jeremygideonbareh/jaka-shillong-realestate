@@ -17,10 +17,10 @@ npm run qa:assert  # Run Playwright computed-style + interactive verification ga
 - **Home (`index.html`)** — 15-section editorial showcase:
   - **Loader**: burgundy screen with the wordmark, a `00%–100%` counter and an arch that opens onto the hero. Its styles (`src/styles/loader.css`) and fonts are inlined into `index.html` at build time so it paints before the main stylesheet. It waits for the typefaces and hero photo (6s at most) and shows once per visit.
   - **Hero Day / Night & Architectural Pins**: Seamless pixel-aligned `BY DAY` / `BY NIGHT` residence toggle plus 3 pulsing architectural target pins opening chamfered callout cards (*Khasi Stone & Timber*, *Highland Light & UPVC*, *Your Private Sanctuary*).
-  - **Editorial Value Carousel, Courtyard Quote & Horizontal Concept Pin**: Pinned desktop horizontal scroll track (`Meghalaya` → `New Shillong` → `The Hills You Wanted`) with Shillong corridor commute markers.
-  - **Interactive Aerial Master Plan**: Drifting highland cloud marquee, pointer **click-and-drag pan** across Shillong ridges, and 4 clickable site inspection pins (*Langkyrding Solar Villa*, *Mawlai Mawkynroh*, *Laitkor Mawrie*, *Mawlai Umsaw Damsite*).
+  - **Editorial Value Carousel, Courtyard Quote & Horizontal Concept Pin**: Pinned desktop horizontal scroll track (`Meghalaya` → `New Shillong` → `The Hills You Wanted`) with locality markers.
+  - **Interactive Aerial Master Plan**: Drifting highland cloud marquee, pointer **click-and-drag pan** across Shillong ridges, and 4 clickable site inspection pins (*Langkyrding Solar Building*, *Mawlai Mawkynroh*, *Laitkor Mawrie*, *Mawlai Umsaw Damsite*).
   - **Typology Switcher, Sticky Twilight Amenities, Space Gallery & Credentials Accordion**: Full interactive controls across desktop, tablet, and mobile (`<=991px` drawer).
-- **Properties (`properties.html`)** — 15 verified Shillong listings across Mawlai, Laitkor, Langkyrding Shyiap, Tynring, Lumkhyriem, Mawkhanu, Siejiong, Mawlynrei, and Baniun with live URL-synced Category, Zone, and Sort filters plus direct WhatsApp & Book-a-Call inquiries.
+- **Properties (`properties.html`)** — 15 Shillong listings, with every price, size and landmark taken from the Instagram post in its `ref`, across Mawlai, Laitkor, Langkyrding Shyiap, Tynring, Lumkhyriem, Mawkhanu, Siejiong, Mawlynrei, and Baniun with live URL-synced Category, Zone, and Sort filters plus direct WhatsApp & Book-a-Call inquiries.
 - **Contact (`contact.html`)** — Powder-sky contact showcase featuring a custom vector drafting map of Shillong corridors with interactive locality pins.
 
 ## Substitutions & Original Artwork

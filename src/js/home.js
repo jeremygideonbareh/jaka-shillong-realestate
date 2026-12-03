@@ -18,6 +18,17 @@ import {
 
 gsap.registerPlugin(ScrollTrigger);
 
+// Cards open centred over their pin. Near a screen edge, slide the card back into view.
+function keepCardOnScreen(wrap) {
+  const card = wrap.querySelector('.floating-tip-card');
+  if (!card) return;
+  card.style.marginLeft = '';
+  const r = card.getBoundingClientRect();
+  const edge = 12;
+  const shift = Math.max(edge - r.left, 0) || Math.min(document.documentElement.clientWidth - edge - r.right, 0);
+  if (shift) card.style.marginLeft = `${shift}px`;
+}
+
 function initHeroModeAndPins() {
   const hero = document.querySelector('[data-hero]');
   if (!hero) return;
@@ -46,6 +57,7 @@ function initHeroModeAndPins() {
       e.stopPropagation();
       const willOpen = !wrap.classList.contains('is-open');
       closeAll(wrap);
+      if (willOpen) keepCardOnScreen(wrap);
       wrap.classList.toggle('is-open', willOpen);
     });
     closeBtn?.addEventListener('click', (e) => {
@@ -178,6 +190,7 @@ function initAerialDragAndPins() {
       e.stopPropagation();
       const open = !pinWrap.classList.contains('is-open');
       closePins(pinWrap);
+      if (open) keepCardOnScreen(pinWrap);
       pinWrap.classList.toggle('is-open', open);
     });
     closeBtn?.addEventListener('click', (e) => {
