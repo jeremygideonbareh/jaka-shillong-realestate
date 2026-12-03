@@ -1,1 +1,0 @@
-import{i as n,a as d,b as o}from"./shared-TjAGLb9T.js";document.addEventListener("DOMContentLoaded",()=>{const a=n();d(a),o();const t=document.querySelector("[data-map-detail]");document.querySelectorAll("[data-map-zone]").forEach(e=>{e.addEventListener("click",()=>{t&&(t.textContent=`${e.dataset.mapZone} — ${e.dataset.mapDesc}`)})})});
