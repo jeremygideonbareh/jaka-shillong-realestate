@@ -5,64 +5,70 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>JAKA Shillong Real Estate — Highland Properties &amp; Assam-Type Residences</title>
     <meta name="description" content="Curated hillside plots, solar-powered homes, and Assam-type residences across Shillong and New Shillong, Meghalaya. Call +91 98622 15517." />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400&family=Pinyon+Script&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="preload" as="font" type="font/woff2" href="./assets/fonts/bodoni-moda.woff2" crossorigin />
+    <link rel="preload" as="font" type="font/woff2" href="./assets/fonts/pinyon-script.woff2" crossorigin />
+    <!-- inline:fonts.css -->
+    <!-- inline:loader.css -->
     <link rel="stylesheet" href="./src/styles/tokens.css" />
     <link rel="stylesheet" href="./src/styles/base.css" />
     <link rel="stylesheet" href="./src/styles/components.css" />
     <link rel="stylesheet" href="./src/styles/home.css" />
   </head>
   <body>
-    <!-- Boot Sequence Preloader -->
+    <!-- Loader: styles are inlined from src/styles/loader.css, the exit runs in src/js/shared.js -->
     <div class="preloader" data-preloader aria-hidden="true">
-      <div class="preloader_bg_a">
-        <span class="preloader_bg_a_text">Shillong</span>
-      </div>
-      <div class="preloader_bg_decor">
-        <svg viewBox="0 0 1000 600" preserveAspectRatio="none" fill="none">
-          <polygon points="14,1 986,1 999,14 999,586 986,599 14,599 1,586 1,14" stroke="rgba(255,255,255,0.18)" stroke-width="1" vector-effect="non-scaling-stroke" />
+      <svg class="preloader_veil"><path class="is-veil" d="M-9-9H9999V9999H-9Z" fill-rule="evenodd" /><path /><path /></svg>
+      <div class="preloader_bg_a" data-ld-fade><span>Shillong</span></div>
+      <svg class="preloader_frame" data-ld-fade viewBox="0 0 1000 600" preserveAspectRatio="none" fill="none">
+        <polygon points="14,1 986,1 999,14 999,586 986,599 14,599 1,586 1,14" stroke="rgba(255,255,255,0.18)" stroke-width="1" vector-effect="non-scaling-stroke" />
+      </svg>
+      <div class="preloader_ctn" data-ld-fade>
+        <svg class="preloader_rosette" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.5">
+          <path d="M32 6 C37 17, 37 25, 32 32 C27 25, 27 17, 32 6 Z" />
+          <path d="M32 58 C37 47, 37 39, 32 32 C27 39, 27 47, 32 58 Z" />
+          <path d="M6 32 C17 27, 25 27, 32 32 C25 37, 17 37, 6 32 Z" />
+          <path d="M58 32 C47 27, 39 27, 32 32 C39 37, 47 37, 58 32 Z" />
+          <circle cx="32" cy="32" r="3" fill="currentColor" />
+          <path d="M16 16 L24 24 M48 16 L40 24 M16 48 L24 40 M48 48 L40 40" stroke-linecap="round" />
         </svg>
-      </div>
-      <div class="preloader_arch_wrap">
-        <div class="preloader_arch_1"></div>
-        <div class="preloader_arch_2"></div>
-      </div>
-
-      <div class="preloader_ctn">
-        <div class="preloader_top">
-          <svg class="preloader_rosette" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.5">
-            <path d="M32 6 C37 17, 37 25, 32 32 C27 25, 27 17, 32 6 Z" />
-            <path d="M32 58 C37 47, 37 39, 32 32 C27 39, 27 47, 32 58 Z" />
-            <path d="M6 32 C17 27, 25 27, 32 32 C25 37, 17 37, 6 32 Z" />
-            <path d="M58 32 C47 27, 39 27, 32 32 C39 37, 47 37, 58 32 Z" />
-            <circle cx="32" cy="32" r="3" fill="currentColor" />
-            <path d="M16 16 L24 24 M48 16 L40 24 M16 48 L24 40 M48 48 L40 40" stroke-linecap="round" />
-          </svg>
-        </div>
-
         <div class="preloader_mid">
-          <div class="preloader_flank c1">KHASI</div>
-          <div class="preloader_logo">
-            <div class="h2">JAKA</div>
-            <div class="h2">SHILLONG</div>
-            <div class="preloader_logo_a a2">Meghalaya</div>
-          </div>
-          <div class="preloader_flank c1">HILLS</div>
+          <div class="preloader_flank">KHASI</div>
+          <div class="preloader_logo"><span><b>JAKA</b></span><span><b>SHILLONG</b></span><i>Meghalaya</i></div>
+          <div class="preloader_flank">HILLS</div>
         </div>
-
         <div class="preloader_bot">
-          <div class="preloader_progress_fill">
-            <div class="preloader_progress_track"></div>
-          </div>
-          <div class="preloader_telemetry">
-            <div class="preloader_counter l2"><span data-preloader-counter>00</span>%</div>
-            <div class="preloader_coords l2">25°34'44"N · 91°53'36"E</div>
-            <div class="l2">JAKA SHILLONG REAL ESTATE</div>
-          </div>
+          <div class="preloader_line"><i></i></div>
+          <div class="preloader_count"><span data-preloader-counter>00</span>%</div>
+          <div class="preloader_coords">25°34'44"N · 91°53'36"E</div>
+          <div>JAKA Shillong Real Estate</div>
         </div>
       </div>
     </div>
+    <script>
+      // Runs before the main script arrives: skips repeat visits, shows the wordmark once its font is in, moves the counter.
+      (function (d) {
+        var seen = false;
+        try { seen = sessionStorage.getItem('jaka_seen_loader'); } catch (e) {}
+        if (seen || (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches)) { d.classList.add('ld-skip'); return; }
+        d.classList.add('ld-on');
+        var type = function () { d.classList.add('ld-type'); };
+        if (document.fonts && document.fonts.load) Promise.all([document.fonts.load('400 40px "Bodoni Moda"', 'JAKA'), document.fonts.load('400 40px "Pinyon Script"', 'M')]).then(type, type);
+        setTimeout(type, 2500);
+        var n = document.querySelector('[data-preloader-counter]'), bar = document.querySelector('.preloader_line i'), v = 0, last = 0;
+        var ld = (window.__ld = { target: 0.82, value: function () { return v; } });
+        (function tick(t) {
+          var dt = last ? Math.min(0.05, (t - last) / 1000) : 0; last = t || 0;
+          v += (ld.target - v) * (1 - Math.exp(-dt * (ld.target === 1 ? 7 : 1.1)));
+          if (ld.target === 1 && v > 0.994) v = 1;
+          n.textContent = String(Math.round(v * 100)).padStart(2, '0');
+          bar.style.transform = 'scaleY(' + v + ')';
+          if (v < 1) requestAnimationFrame(tick);
+        })();
+        // if the main script never runs, do not trap the visitor behind the loader
+        setTimeout(function () { if (!ld.owned) { d.classList.add('ld-skip'); d.classList.remove('ld-on'); } }, 12000);
+      })(document.documentElement);
+    </script>
+    <!-- styles -->
 
     <!-- Route Transition Curtain -->
     <div class="route-curtain" data-route-curtain aria-hidden="true"></div>
@@ -144,8 +150,8 @@
       <section id="hero" class="hero-scroll-area" data-surface="dark">
         <div class="hero-w" data-hero>
           <div class="hero-bg-layer">
-            <img class="hero-bg-img is-day" src="./assets/hero-day.webp" alt="Shillong Assam-type heritage residence in daylight" />
-            <img class="hero-bg-img is-night" src="./assets/hero-night.webp" alt="Shillong Assam-type heritage residence illuminated at twilight" />
+            <picture><source media="(max-aspect-ratio: 4/5)" srcset="./assets/hero-day-m.webp" /><img class="hero-bg-img is-day" data-hero-img fetchpriority="high" src="./assets/hero-day.webp" alt="Shillong Assam-type heritage residence in daylight" /></picture>
+            <picture><source media="(max-aspect-ratio: 4/5)" srcset="./assets/hero-night-m.webp" /><img class="hero-bg-img is-night" fetchpriority="low" src="./assets/hero-night.webp" alt="Shillong Assam-type heritage residence illuminated at twilight" /></picture>
           </div>
           <div class="hero-bg-scrim"></div>
 
@@ -272,8 +278,8 @@
 
       <!-- SECTION 5: THE CONCEPT + HORIZONTAL PINNED SEQUENCE -->
       <section class="concept-section" data-surface="cream" data-concept-area>
-        <img class="blossom-float is-top-left" src="./assets/blossom-accent.png" alt="" aria-hidden="true" />
-        <img class="blossom-float is-right" src="./assets/blossom-accent.png" alt="" aria-hidden="true" />
+        <img class="blossom-float is-top-left" src="./assets/blossom-accent.webp" loading="lazy" decoding="async" alt="" aria-hidden="true" />
+        <img class="blossom-float is-right" src="./assets/blossom-accent.webp" loading="lazy" decoding="async" alt="" aria-hidden="true" />
 
         <div class="concept-header">
           <h2 class="concept-kicker l1">THE CONCEPT</h2>
@@ -535,8 +541,8 @@
 
       <!-- SECTION 12: CREDENTIALS ACCORDION -->
       <section class="credentials-section" data-surface="cream">
-        <img class="blossom-float is-top-left" src="./assets/blossom-accent.png" alt="" aria-hidden="true" />
-        <img class="blossom-float is-right" src="./assets/blossom-accent.png" alt="" aria-hidden="true" />
+        <img class="blossom-float is-top-left" src="./assets/blossom-accent.webp" loading="lazy" decoding="async" alt="" aria-hidden="true" />
+        <img class="blossom-float is-right" src="./assets/blossom-accent.webp" loading="lazy" decoding="async" alt="" aria-hidden="true" />
         <div class="a-center l1 reg">A PLACE TO ROOT — TO RETURN SEASON AFTER SEASON</div>
 
         <div class="accordion-list">

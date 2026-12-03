@@ -15,7 +15,7 @@ npm run qa:assert  # Run Playwright computed-style + interactive verification ga
 ## Pages & Features
 
 - **Home (`index.html`)** — 15-section editorial showcase:
-  - **Boot Preloader**: Deep burgundy curtain (`#340c24`) with chamfered octagonal border, `00%–100%` counter, Shillong coordinates (`25°34'44"N · 91°53'36"E`), and rising double-lined Roman arch reveal.
+  - **Loader**: burgundy screen with the wordmark, a `00%–100%` counter and an arch that opens onto the hero. Its styles (`src/styles/loader.css`) and fonts are inlined into `index.html` at build time so it paints before the main stylesheet. It waits for the typefaces and hero photo (6s at most) and shows once per visit.
   - **Hero Day / Night & Architectural Pins**: Seamless pixel-aligned `BY DAY` / `BY NIGHT` residence toggle plus 3 pulsing architectural target pins opening chamfered callout cards (*Khasi Stone & Timber*, *Highland Light & UPVC*, *Your Private Sanctuary*).
   - **Editorial Value Carousel, Courtyard Quote & Horizontal Concept Pin**: Pinned desktop horizontal scroll track (`Meghalaya` → `New Shillong` → `The Hills You Wanted`) with Shillong corridor commute markers.
   - **Interactive Aerial Master Plan**: Drifting highland cloud marquee, pointer **click-and-drag pan** across Shillong ridges, and 4 clickable site inspection pins (*Langkyrding Solar Villa*, *Mawlai Mawkynroh*, *Laitkor Mawrie*, *Mawlai Umsaw Damsite*).
@@ -27,7 +27,7 @@ npm run qa:assert  # Run Playwright computed-style + interactive verification ga
 
 No external site media, proprietary fonts, or third-party templates were hotlinked or copied. Every font and visual asset was replaced with open-CDN typography and locally synthesized Meghalaya artwork:
 
-### Typography Substitutions (Open Google Fonts CDN)
+### Typography Substitutions (Open fonts, self-hosted in `public/assets/fonts`)
 | Role | Open-CDN Substitution | Metrics & Treatment |
 |---|---|---|
 | Monumental Display Serif | `Bodoni Moda` (`400`) | Tight leading (`87.5%–91.6%`), `-0.024em` tracking, `1vw` fluid scaling |
@@ -48,3 +48,7 @@ Verified against `clone-workspace/era-residence/03-design-spec/assertions.json` 
 - **Production Build (`npm run build`)**: Clean exit `0`
 - **`scripts/assert-styles.mjs`**: **`61 / 61 passed, 0 failed`** (`06-qa/cycle-2/metrics.json`)
 - **Responsive & Interactive Suite (`06-qa/cycle-2/interactive-report.json`)**: `16 / 16` checks passing (`0` horizontal overflow at `768×1024` and `375×667`, `0` console errors, `0` failed asset requests).
+
+## Publishing
+
+`npm run build`, then commit the contents of `dist/` to the `gh-pages` branch.

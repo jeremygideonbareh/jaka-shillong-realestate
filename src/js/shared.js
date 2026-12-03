@@ -25,66 +25,71 @@ export function initLenis() {
   return lenis;
 }
 
-export function initPreloader(onComplete) {
-  const preloader = document.querySelector('[data-preloader]');
-  if (!preloader) {
-    onComplete?.();
-    return;
-  }
+// An arch-shaped window. w is its width, y its top; it always runs off the bottom of the screen.
+function archPath(W, H, w, y) {
+  const r = w / 2, x = (W - w) / 2;
+  return `M${x} ${H + 40}V${y + r}A${r} ${r} 0 0 1 ${x + w} ${y + r}V${H + 40}Z`;
+}
 
-  const finishImmediate = () => {
-    preloader.classList.add('is-done');
-    preloader.style.display = 'none';
-    document.documentElement.style.overflow = '';
+export function initPreloader(onComplete) {
+  const html = document.documentElement;
+  const preloader = document.querySelector('[data-preloader]');
+  const ld = window.__ld;
+
+  const finish = () => {
+    preloader?.classList.add('is-done');
+    html.classList.remove('ld-on');
     onComplete?.();
   };
-
-  if (prefersReducedMotion() || sessionStorage.getItem('jaka_seen_loader')) {
-    finishImmediate();
+  if (!preloader || !ld || html.classList.contains('ld-skip')) {
+    finish();
     return;
   }
+  ld.owned = true;
 
-  const counterEl = preloader.querySelector('[data-preloader-counter]');
-  const trackEl = preloader.querySelector('.preloader_progress_track');
-  const ctnEl = preloader.querySelector('.preloader_ctn');
+  const [veil, line1, line2] = preloader.querySelectorAll('.preloader_veil path');
+  const hero = document.querySelector('[data-hero-img]');
+  const heroLayer = hero?.closest('.hero-bg-layer');
+  const wait = (ms) => new Promise((r) => setTimeout(r, ms));
+  const sinceStart = (ms) => wait(Math.max(0, ms - performance.now()));
 
-  document.documentElement.style.overflow = 'hidden';
-  const counter = { val: 0 };
+  // Hold for the typefaces and the hero photo, so the arch never opens on an empty page. Never longer than 6s.
+  const ready = Promise.all([
+    document.fonts?.ready,
+    hero?.decode ? hero.decode().catch(() => {}) : null,
+    sinceStart(1500),
+    wait(700)
+  ]);
 
-  const tl = gsap.timeline({
-    onComplete: () => {
-      sessionStorage.setItem('jaka_seen_loader', '1');
-      finishImmediate();
-    }
+  Promise.race([ready, sinceStart(6000).then(() => wait(700))]).then(async () => {
+    ld.target = 1;
+    const t0 = performance.now();
+    while (ld.value() < 1 && performance.now() - t0 < 1200) await wait(40);
+
+    const W = preloader.clientWidth;
+    const H = preloader.clientHeight;
+    const rest = Math.min(W * 0.64, H * 0.5);
+    const full = W * 1.06;
+    const arch = { w: rest * 0.8, y: H + 30 };
+    const gap = Math.max(7, W * 0.008);
+    const draw = () => {
+      veil.setAttribute('d', `M-9-9H${W + 9}V${H + 99}H-9Z${archPath(W, H, arch.w, arch.y)}`);
+      line1.setAttribute('d', archPath(W, H, arch.w + gap * 2, arch.y - gap));
+      line2.setAttribute('d', archPath(W, H, arch.w + gap * 4, arch.y - gap * 2));
+    };
+    draw();
+
+    const tl = gsap.timeline({
+      onComplete: () => {
+        try { sessionStorage.setItem('jaka_seen_loader', '1'); } catch { /* private mode */ }
+        finish();
+      }
+    })
+      .to(preloader.querySelectorAll('[data-ld-fade]'), { autoAlpha: 0, duration: 0.4, ease: 'power2.in' }, 0)
+      .to(arch, { w: rest, y: H * 0.24, duration: 0.85, ease: 'power3.out', onUpdate: draw }, 0.15)
+      .to(arch, { w: full, y: -full / 2 - gap * 3, duration: 0.8, ease: 'power3.inOut', onUpdate: draw }, 0.82);
+    if (heroLayer) tl.fromTo(heroLayer, { scale: 1.18 }, { scale: 1, duration: 1.5, ease: 'power3.out', clearProps: 'transform' }, 0.15);
   });
-
-  if (trackEl) gsap.set(trackEl, { scaleY: 0, transformOrigin: 'top center' });
-
-  tl.to(counter, {
-    val: 100,
-    duration: 1.65,
-    ease: 'power2.inOut',
-    onUpdate: () => {
-      if (counterEl) {
-        counterEl.textContent = String(Math.round(counter.val)).padStart(2, '0');
-      }
-      if (trackEl) {
-        gsap.set(trackEl, { scaleY: counter.val / 100 });
-      }
-    }
-  })
-    .to(ctnEl, { opacity: 0, duration: 0.35, ease: 'power2.in' }, '+=0.15')
-    .to(preloader, {
-      '--arch-w': '44vw',
-      '--arch-y': '12vh',
-      duration: 0.65,
-      ease: 'power3.inOut'
-    }, '<')
-    .to(preloader, {
-      clipPath: 'inset(0% 0% 100% 0%)',
-      duration: 0.75,
-      ease: 'power3.inOut'
-    });
 }
 
 export function initScrollTelemetry(lenis) {
@@ -130,6 +135,19 @@ export function initScrollTelemetry(lenis) {
     });
     track.addEventListener('pointerup', () => { dragging = false; });
   }
+}
+
+// Phones and tablets: the header has no background, so it hides on the way down the page
+function initHeaderAway() {
+  const header = document.querySelector('.site-header');
+  if (!header) return;
+  let last = window.scrollY;
+  window.addEventListener('scroll', () => {
+    const y = Math.max(0, window.scrollY);
+    if (Math.abs(y - last) < 8 && y > 80) return;
+    header.classList.toggle('is-away', y > last && y > 80);
+    last = y;
+  }, { passive: true });
 }
 
 export function initThemeSensor() {
@@ -296,6 +314,8 @@ export function initFooterScrollTop(lenis) {
 
 export function initRouteTransitions() {
   const curtain = document.querySelector('[data-route-curtain]');
+  // Swiping back on a phone restores the page as it was left, with the curtain still closed
+  window.addEventListener('pageshow', (e) => { if (e.persisted) curtain?.classList.remove('is-active'); });
   if (!curtain || prefersReducedMotion()) return;
   document.querySelectorAll('a[href]').forEach((link) => {
     const href = link.getAttribute('href');
@@ -329,6 +349,7 @@ export function initMagneticButtons() {
 export function initShared(lenis) {
   initScrollTelemetry(lenis);
   initThemeSensor();
+  initHeaderAway();
   initModalsAndMenu();
   initCookies();
   initFooterScrollTop(lenis);
